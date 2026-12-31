@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#11121b"><meta name="color-scheme" content="dark light">
+<title>Nihongo Quest · 日本語クエスト</title>
+<link rel="icon" href="./icons/crest.svg"><link rel="apple-touch-icon" href="./icons/icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Nihongo Quest"><link rel="manifest" href="./manifest.json">
+<link rel="stylesheet" href="./style.css"><script>
+window.nqBootFailed=()=>{
+ document.getElementById("splash")?.remove()
+ const shell=document.getElementById("shell")
+ if(!shell||shell.childElementCount)return
+ shell.innerHTML='<main class="stack"><h1>Nihongo Quest</h1><p id="startup"></p><button type="button">Retry</button></main>'
+ document.getElementById("startup").textContent=location.protocol==="file:"?"Open the app using HTTPS or localhost. See README.md.":"The app could not load. Check your connection and retry. Keep your browser data."
+ shell.querySelector("button").onclick=()=>location.reload()
+}
+window.nqBootTimeout=setTimeout(window.nqBootFailed,20000)
+</script><script type="module" src="./js/app.js" onerror="window.nqBootFailed()"></script></head>
+<body><div id="splash"><img src="./icons/crest.svg" width="90" alt=""><h1>Nihongo Quest</h1><big lang="ja">日本語クエスト</big><p>From Zero to JLPT N3</p></div>
+<div id="shell"></div><div id="toast" role="status"></div><div id="sound"></div><dialog id="dialog"></dialog><noscript>Enable JavaScript to study Japanese.</noscript></body></html>

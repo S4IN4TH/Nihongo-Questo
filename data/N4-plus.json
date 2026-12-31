@@ -1,0 +1,1527 @@
+[
+ {
+  "id": "N4-R02",
+  "parent": "N4-02",
+  "title": [
+   "A wish to try",
+   "आज़माने की इच्छा",
+   "Try karne ki ichchha",
+   "करून पाहण्याची इच्छा"
+  ],
+  "rule": "Vて ＋ みたい",
+  "explain": [
+   "Attach たい to the stem of みる after a て-form. You want to try the action yourself.",
+   "て रूप के बाद みる का る हटाकर たい जोड़ें। इससे खुद वह काम आज़माने की इच्छा दिखती है।",
+   "て-form ke baad みる ka る hata kar たい lagao. Tum khud woh kaam try karna chahte ho.",
+   "て रूपानंतर みる मधला る काढून たい लावा. स्वतः ती कृती करून पाहावीशी वाटते."
+  ],
+  "examples": [
+   [
+    "北海道でスキーをしてみたいです。",
+    "ほっかいどうですきーをしてみたいです。",
+    [
+     "I want to try skiing in Hokkaido.",
+     "मैं होक्काइडो में स्कीइंग आज़माना चाहता हूँ।",
+     "Hokkaido mein skiing try karna chahta hoon.",
+     "मला होक्काइदोमध्ये स्कीइंग करून पाहायचे आहे."
+    ]
+   ]
+  ],
+  "gap": [
+   "この料理を一度作って＿です。",
+   "みたい",
+   [
+    "みるたい",
+    "みたく",
+    "みますたい"
+   ],
+   [
+    "作ってみる becomes 作ってみたい.",
+    "作ってみる से 作ってみたい बनता है।",
+    "作ってみる se 作ってみたい banta hai.",
+    "作ってみる चे 作ってみたい होते."
+   ]
+  ],
+  "read": [
+   "旅行で京都へ行きます。去年はお寺を見ました。今年は自分でお茶を作ってみたいです。",
+   "りょこうできょうとへいきます。きょねんはおてらをみました。ことしはじぶんでおちゃをつくってみたいです。",
+   "今年は何をしたいですか。",
+   "お茶を作る",
+   [
+    "お寺を建てる",
+    "お茶を売る",
+    "お寺で働く"
+   ],
+   [
+    "今年 marks this year’s wish. The temple was last year.",
+    "今年 से इस साल की इच्छा पता चलती है। मंदिर पिछले साल देखा था।",
+    "今年 se is saal ki wish pata chalti hai. Mandir pichhle saal dekha tha.",
+    "今年 यंदाची इच्छा दाखवते. मंदिर गेल्या वर्षी पाहिले."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R03",
+  "parent": "N4-03",
+  "title": [
+   "Casual preparation",
+   "बोलचाल में तैयारी",
+   "Casual planning",
+   "बोलचालीतील तयारी"
+  ],
+  "rule": "〜ておく → 〜とく ／ 〜でおく → 〜どく",
+  "explain": [
+   "Friends shorten ておく to とく and でおく to どく. Keep the full form with a teacher.",
+   "दोस्तों से बात करते समय ておく की जगह とく और でおく की जगह どく बोलते हैं। शिक्षक से पूरा रूप कहें।",
+   "Doston mein ておく ko とく aur でおく ko どく bolte hain. Teacher ke saath full form rakho.",
+   "मित्रांत ておく ऐवजी とく आणि でおく ऐवजी どく म्हणतात. शिक्षकांशी बोलताना पूर्ण रूप वापरा."
+  ],
+  "examples": [
+   [
+    "先に席を取っとくね。",
+    "さきにせきをとっとくね。",
+    [
+     "I’ll save us seats in advance.",
+     "मैं पहले ही सीटें रख लूँगा।",
+     "Main pehle hi seats rakh loonga.",
+     "मी आधीच जागा धरून ठेवतो."
+    ]
+   ]
+  ],
+  "gap": [
+   "読んでおく → 読ん＿",
+   "どく",
+   [
+    "とく",
+    "でとく",
+    "でる"
+   ],
+   [
+    "読んで ends in で, so use どく.",
+    "読んで का अंत で है, इसलिए どく लगाएँ।",
+    "読んで ke end mein で hai, isliye どく.",
+    "読んで च्या शेवटी で असल्यामुळे どく येते."
+   ]
+  ],
+  "read": [
+   "明日のパーティー、飲み物は私が買っとくね。ケーキは兄が作るよ。お皿を持ってきてくれる？",
+   "あしたのぱーてぃー、のみものはわたしがかっとくね。けーきはあにがつくるよ。おさらをもってきてくれる？",
+   "メッセージを書いた人が用意するのは何ですか。",
+   "飲み物",
+   [
+    "ケーキ",
+    "お皿",
+    "テーブル"
+   ],
+   [
+    "私が買っとく identifies who will buy the drinks.",
+    "私が買っとく से पता चलता है कि संदेश लिखने वाला पेय खरीदेगा।",
+    "私が買っとく batata hai ki message likhne wala drinks kharidega.",
+    "私が買っとく वरून संदेश लिहिणारी व्यक्ती पेये आणणार हे कळते."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R04",
+  "parent": "N4-04",
+  "title": [
+   "Spoken shortcuts",
+   "बोलचाल के छोटे रूप",
+   "Casual short forms",
+   "बोलचालीतील लघुरूपे"
+  ],
+  "rule": "〜てしまう → 〜ちゃう ／ 〜でしまう → 〜じゃう",
+  "explain": [
+   "In conversation, てしまった becomes ちゃった and でしまった becomes じゃった. Both can signal regret or completion.",
+   "बोलचाल में てしまった का ちゃった और でしまった का じゃった होता है। दोनों से पछतावा या काम पूरा होना दिख सकता है।",
+   "Baat karte waqt てしまった ko ちゃった aur でしまった ko じゃった bolo. Regret ya completion dono ho sakte hain.",
+   "बोलताना てしまった चे ちゃった आणि でしまった चे じゃった होते. खंत किंवा काम पूर्ण झाल्याचा भाव येऊ शकतो."
+  ],
+  "examples": [
+   [
+    "ジュースを全部飲んじゃった。",
+    "じゅーすをぜんぶのんじゃった。",
+    [
+     "I finished all the juice.",
+     "मैं सारा जूस पी गया।",
+     "Maine saara juice pee liya.",
+     "मी सगळा रस पिऊन टाकला."
+    ]
+   ]
+  ],
+  "gap": [
+   "忘れてしまった → 忘れ＿",
+   "ちゃった",
+   [
+    "じゃった",
+    "でちゃった",
+    "しまっただ"
+   ],
+   [
+    "Replace the entire てしまった ending with ちゃった.",
+    "पूरा てしまった हटाकर ちゃった लगाएँ।",
+    "Poore てしまった ki jagah ちゃった lagao.",
+    "संपूर्ण てしまった ऐवजी ちゃった लावा."
+   ]
+  ],
+  "read": [
+   "ごめん。借りた本にコーヒーをこぼしちゃった。新しいのを買って、金曜日に返すね。",
+   "ごめん。かりたほんにこーひーをこぼしちゃった。あたらしいのをかって、きんようびにかえすね。",
+   "何をしてしまいましたか。",
+   "本を汚した",
+   [
+    "本をなくした",
+    "本を売った",
+    "本を忘れた"
+   ],
+   [
+    "Spilling coffee damaged the book. The apology signals regret.",
+    "कॉफ़ी गिरने से किताब गंदी हुई। माफ़ी से पछतावा दिखता है।",
+    "Coffee girne se kitaab gandi hui. Sorry se regret dikh raha hai.",
+    "कॉफी सांडल्याने पुस्तक खराब झाले. माफीवरून खंत कळते."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R05",
+  "parent": "N4-05",
+  "title": [
+   "How to do something",
+   "करने का तरीका",
+   "Kaise karte hain",
+   "करण्याची पद्धत"
+  ],
+  "rule": "Vます − ます ＋ 方",
+  "explain": [
+   "Replace ます with 方, read かた. Connect an object with の as in 箸の使い方.",
+   "ます हटाकर 方 लगाएँ और かた पढ़ें। वस्तु के साथ の लगाएँ, जैसे 箸の使い方।",
+   "ます hata kar 方 lagao, ise かた padho. Object ko の se jodo jaise 箸の使い方.",
+   "ます ऐवजी 方 लावून かた वाचा. वस्तूला の जोडा, जसे 箸の使い方."
+  ],
+  "examples": [
+   [
+    "この字の読み方を教えてください。",
+    "このじのよみかたをおしえてください。",
+    [
+     "Please tell me how to read this character.",
+     "कृपया बताइए कि यह अक्षर कैसे पढ़ें।",
+     "Yeh character kaise padhte hain, bataiye.",
+     "हे अक्षर कसे वाचायचे ते सांगा."
+    ]
+   ]
+  ],
+  "gap": [
+   "この切符の＿方が分かりません。",
+   "買い",
+   [
+    "買う",
+    "買って",
+    "買った"
+   ],
+   [
+    "買います loses ます before 方.",
+    "方 से पहले 買います का ます हटता है।",
+    "方 se pehle 買います ka ます hatao.",
+    "方 आधी 買います मधील ます काढा."
+   ]
+  ],
+  "read": [
+   "図書館の入口に地図があります。本の探し方が分からないときは、二階の受付で聞いてください。",
+   "としょかんのいりぐちにちずがあります。ほんのさがしかたがわからないときは、にかいのうけつけできいてください。",
+   "本を探す方法はどこで聞けますか。",
+   "二階の受付",
+   [
+    "入口の外",
+    "一階の教室",
+    "駅の前"
+   ],
+   [
+    "The map is at the entrance. Staff on floor two explain how to find books.",
+    "नक्शा प्रवेश पर है। किताब खोजने की जानकारी दूसरी मंज़िल पर मिलेगी।",
+    "Map entrance par hai. Books dhoondhne ka tareeka second floor par poochho.",
+    "नकाशा प्रवेशाजवळ आहे. पुस्तके कशी शोधायची ते दुसऱ्या मजल्यावर विचारा."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R06",
+  "parent": "N4-06",
+  "title": [
+   "Excessive qualities",
+   "हद से ज़्यादा",
+   "Zaroorat se zyada",
+   "अतिप्रमाण"
+  ],
+  "rule": "イ形 − い ＋ すぎる ／ ナ形 ＋ すぎる",
+  "explain": [
+   "Remove the final い of an い-adjective or the linking な of a な-adjective. Add すぎる when a quality exceeds what is useful.",
+   "い विशेषण का आखिरी い या な विशेषण का な हटाकर すぎる जोड़ें। गुण ज़रूरत से ज़्यादा है।",
+   "い-adjective ka last い ya な-adjective ka な hatao. Zaroorat se zyada ho toh すぎる lagao.",
+   "い विशेषणाचा शेवटचा い किंवा な विशेषणाचा な काढून すぎる लावा. गुण गरजेपेक्षा जास्त आहे."
+  ],
+  "examples": [
+   [
+    "この部屋は静かすぎます。",
+    "このへやはしずかすぎます。",
+    [
+     "This room is too quiet.",
+     "इस कमरे में कुछ ज़्यादा ही शांति है।",
+     "Yeh room kuch zyada hi quiet hai.",
+     "या खोलीत जरा जास्तच शांतता आहे."
+    ]
+   ]
+  ],
+  "gap": [
+   "この靴は＿すぎて、歩けません。",
+   "小さ",
+   [
+    "小さい",
+    "小さな",
+    "小さくて"
+   ],
+   [
+    "小さい loses its final い before すぎる.",
+    "すぎる से पहले 小さい का आखिरी い हटता है।",
+    "小さい se last い hata kar すぎる lagao.",
+    "すぎる आधी 小さい मधील शेवटचा い जातो."
+   ]
+  ],
+  "read": [
+   "青いコートは安いですが、大きすぎます。白いのは少し高いですが、ちょうどいいので、白いのにします。",
+   "あおいこーとはやすいですが、おおきすぎます。しろいのはすこしたかいですが、ちょうどいいので、しろいのにします。",
+   "白いコートを選ぶ理由は何ですか。",
+   "大きさが合うから",
+   [
+    "一番安いから",
+    "青いのが小さいから",
+    "色が嫌いだから"
+   ],
+   [
+    "The blue one is too big. ちょうどいい means the white one fits.",
+    "नीला बड़ा है। ちょうどいい से सफ़ेद का सही नाप पता चलता है।",
+    "Blue bada hai. ちょうどいい matlab white ka size sahi hai.",
+    "निळा मोठा आहे. ちょうどいい म्हणजे पांढरा मापात बसतो."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R07",
+  "parent": "N4-07",
+  "title": [
+   "Unlikely to happen",
+   "होने की संभावना कम",
+   "Hona mushkil lagna",
+   "शक्यता कमी दिसणे"
+  ],
+  "rule": "Vます − ます ＋ そうにない",
+  "explain": [
+   "Use the verb stem with そうにない when the signs suggest an event is unlikely. そうにありません is polite.",
+   "क्रिया के ます रूप से ます हटाकर そうにない लगाएँ। संकेतों से लगता है कि घटना नहीं होगी। विनम्र रूप そうにありません है।",
+   "Verb stem ke baad そうにない lagao jab signs se lage ki kuch nahi hoga. Polite form そうにありません hai.",
+   "क्रियापदातील ます काढून そうにない लावा. दिसणाऱ्या खुणांवरून शक्यता कमी वाटते. नम्र रूप そうにありません आहे."
+  ],
+  "examples": [
+   [
+    "雨はすぐにはやみそうにありません。",
+    "あめはすぐにはやみそうにありません。",
+    [
+     "It doesn’t look like the rain will stop soon.",
+     "बारिश जल्दी थमती नहीं लगती।",
+     "Baarish jaldi rukti nahi lag rahi.",
+     "पाऊस लवकर थांबेल असे दिसत नाही."
+    ]
+   ]
+  ],
+  "gap": [
+   "今日は仕事が＿そうにない。",
+   "終わり",
+   [
+    "終わる",
+    "終わった",
+    "終わって"
+   ],
+   [
+    "Use the stem 終わり from 終わります.",
+    "終わります का मूल 終わり लें।",
+    "終わります ka stem 終わり lo.",
+    "終わります मधील 終わり वापरा."
+   ]
+  ],
+  "read": [
+   "バスがなかなか来ません。このままでは九時の授業に間に合いそうにないので、先生に電話しました。",
+   "ばすがなかなかきません。このままではくじのじゅぎょうにまにあいそうにないので、せんせいにでんわしました。",
+   "どうして電話しましたか。",
+   "授業に遅れそうだから",
+   [
+    "授業が終わったから",
+    "先生を迎えるから",
+    "バスに乗れたから"
+   ],
+   [
+    "間に合いそうにない means the speaker expects to be late.",
+    "間に合いそうにない से देर होने का अंदेशा है।",
+    "間に合いそうにない matlab late hone ka darr hai.",
+    "間に合いそうにない म्हणजे वेळेत पोहोचण्याची शक्यता कमी आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R10",
+  "parent": "N4-10",
+  "title": [
+   "No longer doing something",
+   "अब ऐसा न करना",
+   "Ab aisa nahi hota",
+   "कृती थांबणे"
+  ],
+  "rule": "Vない − い ＋ くなる",
+  "explain": [
+   "Change final ない to なくなる to describe a habit or situation that has stopped. Use a negative potential for lost ability.",
+   "आदत छूटने या स्थिति बदलने पर ない को なくなる बनाएँ। क्षमता खोने पर क्रिया का नकारात्मक क्षमता रूप लें।",
+   "Aadat chhootne par ない ko なくなる banao. Ability chali gayi ho toh negative potential use karo.",
+   "सवय सुटल्यास ない ऐवजी なくなる लावा. क्षमता गेली असेल तर नकारार्थी शक्यतादर्शक रूप वापरा."
+  ],
+  "examples": [
+   [
+    "最近は夜にコーヒーを飲まなくなりました。",
+    "さいきんはよるにこーひーをのまなくなりました。",
+    [
+     "I’ve stopped drinking coffee at night.",
+     "अब मैं रात में कॉफ़ी नहीं पीता।",
+     "Ab raat mein coffee peena chhod diya hai.",
+     "हल्ली मी रात्री कॉफी पिणे सोडले आहे."
+    ]
+   ]
+  ],
+  "gap": [
+   "行かない → 行か＿なりました。",
+   "なく",
+   [
+    "ない",
+    "なかった",
+    "ないで"
+   ],
+   [
+    "The negative joins なる with なく.",
+    "नकारात्मक रूप なく से なる जुड़ता है।",
+    "Negative ko なく se なる ke saath jodo.",
+    "नकारार्थी रूपाला なく वापरून なる जोडतात."
+   ]
+  ],
+  "read": [
+   "昔は毎日テレビを見ました。去年スマホを買ってから、テレビを見なくなりました。今は電車で動画を見ます。",
+   "むかしはまいにちてれびをみました。きょねんすまほをかってから、てれびをみなくなりました。いまはでんしゃでどうがをみます。",
+   "今は何をしていますか。",
+   "電車で動画を見ている",
+   [
+    "毎晩テレビを見ている",
+    "スマホを売っている",
+    "電車で新聞を読んでいる"
+   ],
+   [
+    "The last sentence gives the new habit. テレビを見なくなった describes the old one ending.",
+    "आखिरी वाक्य नई आदत बताता है। टीवी देखना छूट गया।",
+    "Last line mein nayi aadat hai. TV dekhna chhoot gaya.",
+    "शेवटचे वाक्य नवी सवय सांगते. टीव्ही पाहणे थांबले."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R17",
+  "parent": "N4-17",
+  "title": [
+   "Asking for guidance",
+   "सलाह माँगना",
+   "Salah maangna",
+   "सल्ला विचारणे"
+  ],
+  "rule": "疑問詞 ＋ Vば ＋ いいですか",
+  "explain": [
+   "Ask what to do by combining a question word with the ば form and いいですか. Use どこ for a place or 何 for a thing.",
+   "प्रश्न शब्द के साथ ば रूप और いいですか लगाकर सलाह माँगें। जगह के लिए どこ और चीज़ के लिए 何 लें।",
+   "Question word ke baad ば form aur いいですか se advice maango. Jagah ke liye どこ, cheez ke liye 何.",
+   "प्रश्नार्थक शब्दानंतर ば रूप आणि いいですか लावून सल्ला विचारा. ठिकाणासाठी どこ व वस्तूसाठी 何 वापरा."
+  ],
+  "examples": [
+   [
+    "どのバスに乗ればいいですか。",
+    "どのばすにのればいいですか。",
+    [
+     "Which bus should I take?",
+     "मुझे कौन सी बस लेनी चाहिए?",
+     "Kaunsi bus leni chahiye?",
+     "मी कोणती बस पकडू?"
+    ]
+   ]
+  ],
+  "gap": [
+   "何を持って＿いいですか。",
+   "行けば",
+   [
+    "行くば",
+    "行きば",
+    "行ったば"
+   ],
+   [
+    "The ば form of 行く is 行けば.",
+    "行く का ば रूप 行けば है।",
+    "行く ka ば form 行けば hai.",
+    "行く चे ば रूप 行けば आहे."
+   ]
+  ],
+  "read": [
+   "「新しいカードはどこで作ればいいですか。」「まず一階で紙をもらって、名前を書いてください。それから三階の窓口に出してください。」",
+   "あたらしいかーどはどこでつくればいいですか。まずいっかいでかみをもらって、なまえをかいてください。それからさんがいのまどぐちにだしてください。",
+   "最初に何をしますか。",
+   "一階で紙をもらう",
+   [
+    "三階で紙を出す",
+    "カードに名前を書く",
+    "三階で待つ"
+   ],
+   [
+    "まず introduces the first step. Submission on floor three comes later.",
+    "まず पहला चरण है। तीसरी मंज़िल पर बाद में जमा करना है।",
+    "まず pehla step hai. Third floor par baad mein submit karo.",
+    "まず पहिली पायरी सांगते. तिसऱ्या मजल्यावर नंतर जमा करायचे आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R25",
+  "parent": "N4-25",
+  "title": [
+   "Occasional actions",
+   "कभी-कभी होने वाली बातें",
+   "Kabhi kabhi",
+   "कधीकधी घडणारी कृती"
+  ],
+  "rule": "V辞書形 ＋ ことがある",
+  "explain": [
+   "The dictionary form before ことがある describes what sometimes happens. With the た form, it describes past experience.",
+   "ことがある से पहले शब्दकोश रूप हो तो काम कभी-कभी होता है। た रूप बीता अनुभव बताता है।",
+   "ことがある se pehle dictionary form matlab kabhi kabhi. た form se past experience pata chalta hai.",
+   "ことがある आधी शब्दकोश रूप असल्यास कृती कधीकधी घडते. た रूपाने पूर्वानुभव समजतो."
+  ],
+  "examples": [
+   [
+    "週末は昼まで寝ることがあります。",
+    "しゅうまつはひるまでねることがあります。",
+    [
+     "I sometimes sleep until noon on weekends.",
+     "सप्ताहांत में कभी-कभी दोपहर तक सोता हूँ।",
+     "Weekend par kabhi kabhi dopahar tak sota hoon.",
+     "सुट्टीच्या दिवशी कधीकधी दुपारपर्यंत झोपतो."
+    ]
+   ]
+  ],
+  "gap": [
+   "忙しい日は、昼ご飯を＿ことがあります。",
+   "忘れる",
+   [
+    "忘れます",
+    "忘れて",
+    "忘れよう"
+   ],
+   [
+    "忘れる is the plain nonpast form needed for a recurring event.",
+    "बार-बार होने वाली बात के लिए सामान्य रूप 忘れる लें।",
+    "Kabhi kabhi hone wali baat ke liye 忘れる lo.",
+    "कधीकधी घडणाऱ्या कृतीसाठी 忘れる वापरा."
+   ]
+  ],
+  "read": [
+   "いつもは自転車で会社へ行きます。雨の日だけ、バスで行くことがあります。今日は晴れているので、自転車で出かけました。",
+   "いつもはじてんしゃでかいしゃへいきます。あめのひだけ、ばすでいくことがあります。きょうははれているので、じてんしゃででかけました。",
+   "どんなときにバスに乗ることがありますか。",
+   "雨の日",
+   [
+    "晴れた日",
+    "毎朝",
+    "毎週日曜日"
+   ],
+   [
+    "雨の日だけ limits bus use to some rainy days.",
+    "雨の日だけ से पता चलता है कि बस सिर्फ़ बारिश में कभी-कभी लेते हैं।",
+    "雨の日だけ matlab sirf baarish ke din kabhi kabhi bus lete hain.",
+    "雨の日だけ मुळे केवळ पावसाच्या दिवशी कधी तरी बस घेतात हे कळते."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R27",
+  "parent": "N4-27",
+  "title": [
+   "Offering a suggestion",
+   "सुझाव देना",
+   "Suggestion dena",
+   "उपाय सुचवणे"
+  ],
+  "rule": "Vた ＋ らどうですか",
+  "explain": [
+   "Use the past plain form plus らどうですか to suggest an action. An unsolicited suggestion can sound critical, so consider the situation.",
+   "सुझाव के लिए साधारण भूतकाल के बाद らどうですか जोड़ें। बिना माँगी सलाह आलोचना जैसी लग सकती है।",
+   "Suggestion ke liye plain past ke baad らどうですか lagao. Bina maange advice criticism lag sakti hai.",
+   "साध्या भूतकाळानंतर らどうですか लावून उपाय सुचवा. न मागितलेला सल्ला टीकेसारखा वाटू शकतो."
+  ],
+  "examples": [
+   [
+    "先生に相談したらどうですか。",
+    "せんせいにそうだんしたらどうですか。",
+    [
+     "How about talking to your teacher?",
+     "अपने शिक्षक से सलाह लें तो कैसा रहेगा?",
+     "Teacher se baat karna kaisa rahega?",
+     "शिक्षकांना विचारले तर कसे होईल?"
+    ]
+   ]
+  ],
+  "gap": [
+   "少し＿らどうですか。",
+   "休んだ",
+   [
+    "休む",
+    "休み",
+    "休んで"
+   ],
+   [
+    "休む becomes 休んだ before ら.",
+    "ら से पहले 休む का रूप 休んだ बनता है।",
+    "ら se pehle 休む se 休んだ banta hai.",
+    "ら आधी 休む चे 休んだ होते."
+   ]
+  ],
+  "read": [
+   "「図書館の本を明日までに返せません。どうしましょう。」「今、電話して、もう一週間借りられるか聞いたらどうですか。」",
+   "としょかんのほんをあしたまでにかえせません。どうしましょう。いま、でんわして、もういっしゅうかんかりられるかきいたらどうですか。",
+   "どんなアドバイスをしましたか。",
+   "電話で期間を延ばせるか聞く",
+   [
+    "新しい本を買う",
+    "明日まで待つ",
+    "本をなくしたと言う"
+   ],
+   [
+    "The suggestion is to ask for another week. Permission is still uncertain.",
+    "एक और हफ़्ता माँगने का सुझाव है। अनुमति अभी नहीं मिली।",
+    "Ek aur hafta maangne ki advice hai. Abhi permission nahi mili.",
+    "आणखी एक आठवडा मागण्याचा सल्ला आहे. परवानगी अजून मिळालेली नाही."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R28",
+  "parent": "N4-28",
+  "title": [
+   "Another form of obligation",
+   "ज़रूरी काम",
+   "Karna zaroori hai",
+   "करणे आवश्यक"
+  ],
+  "rule": "Vない − ない ＋ なくてはいけない",
+  "explain": [
+   "Use なくてはいけない to state an obligation. In everyday speech, なくては often shortens to なくちゃ.",
+   "अनिवार्य काम के लिए なくてはいけない लगाएँ। बातचीत में なくては अक्सर なくちゃ बन जाता है।",
+   "Compulsory kaam ke liye なくてはいけない lagao. Bolte waqt なくては aksar なくちゃ banta hai.",
+   "बंधन दाखवण्यासाठी なくてはいけない लावा. बोलताना なくては चे अनेकदा なくちゃ होते."
+  ],
+  "examples": [
+   [
+    "明日は早く起きなくてはいけません。",
+    "あしたははやくおきなくてはいけません。",
+    [
+     "I have to get up early tomorrow.",
+     "कल मुझे जल्दी उठना है।",
+     "Kal mujhe jaldi uthna hai.",
+     "उद्या मला लवकर उठावे लागेल."
+    ]
+   ]
+  ],
+  "gap": [
+   "学生証を＿なくてはいけません。",
+   "見せ",
+   [
+    "見せる",
+    "見せた",
+    "見せて"
+   ],
+   [
+    "Start with 見せない. Replace ない with なくてはいけません.",
+    "見せない के ない की जगह なくてはいけません लगाएँ।",
+    "見せない mein ない ko なくてはいけません se badlo.",
+    "見せない मधील ない च्या जागी なくてはいけません लावा."
+   ]
+  ],
+  "read": [
+   "明日の練習は体育館です。靴は学校で借りられますが、水は自分で持ってこなくてはいけません。",
+   "あしたのれんしゅうはたいいくかんです。くつはがっこうでかりられますが、みずはじぶんでもってこなくてはいけません。",
+   "必ず持ってくるものは何ですか。",
+   "水",
+   [
+    "靴",
+    "ボール",
+    "お弁当"
+   ],
+   [
+    "Shoes are available to borrow. Only water is required here.",
+    "जूते उधार मिलेंगे। पानी साथ लाना ज़रूरी है।",
+    "Shoes udhaar milenge. Paani laana zaroori hai.",
+    "बूट उसनवार मिळतात. पाणी आणणे आवश्यक आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R29",
+  "parent": "N4-29",
+  "title": [
+   "Permission without objection",
+   "कोई आपत्ति नहीं",
+   "Koi dikkat nahi",
+   "हरकत नाही"
+  ],
+  "rule": "Vて ＋ もかまわない",
+  "explain": [
+   "Attach もかまわない to a て-form to say an action is acceptable. てもかまいません is the polite version.",
+   "て रूप के बाद もかまわない कहने का मतलब है कि काम करने पर आपत्ति नहीं है। विनम्र रूप てもかまいません है।",
+   "て-form ke baad もかまわない matlab koi dikkat nahi. Polite version てもかまいません hai.",
+   "て रूपानंतर もかまわない लावल्यास कृती करायला हरकत नसते. नम्र रूप てもかまいません आहे."
+  ],
+  "examples": [
+   [
+    "ここに荷物を置いてもかまいません。",
+    "ここににもつをおいてもかまいません。",
+    [
+     "You may leave your luggage here.",
+     "आप यहाँ सामान रख सकते हैं।",
+     "Aap yahan samaan rakh sakte hain.",
+     "इथे सामान ठेवायला हरकत नाही."
+    ]
+   ]
+  ],
+  "gap": [
+   "この辞書を＿もかまいません。",
+   "使って",
+   [
+    "使う",
+    "使った",
+    "使い"
+   ],
+   [
+    "使う takes the form 使って before もかまいません.",
+    "もかまいません से पहले 使う का 使って होता है।",
+    "もかまいません se pehle 使う ka 使って banta hai.",
+    "もかまいません आधी 使う चे 使って होते."
+   ]
+  ],
+  "read": [
+   "この部屋では水を飲んでもかまいません。食事は外のベンチでお願いします。ごみは持って帰ってください。",
+   "このへやではみずをのんでもかまいません。しょくじはそとのべんちでおねがいします。ごみはもってかえってください。",
+   "部屋の中で何ができますか。",
+   "水を飲む",
+   [
+    "食事をする",
+    "ごみを置いて帰る",
+    "パンを食べる"
+   ],
+   [
+    "Permission applies to water. Meals belong outside.",
+    "कमरे में पानी पीने की अनुमति है। खाना बाहर खाएँ।",
+    "Andar paani allowed hai. Khana baahar khaao.",
+    "आत पाणी पिण्याची परवानगी आहे. जेवण बाहेर करा."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R30",
+  "parent": "N4-30",
+  "title": [
+   "Offering to help",
+   "मदद की पेशकश",
+   "Madad offer karna",
+   "मदत सुचवणे"
+  ],
+  "rule": "V意向形 ＋ か",
+  "explain": [
+   "Add か to the casual volitional to offer help to a friend. Use ましょうか in polite situations.",
+   "दोस्त को मदद की पेशकश के लिए इच्छासूचक रूप में か जोड़ें। विनम्रता के लिए ましょうか कहें।",
+   "Friend ko help offer karne ke liye volitional form ke baad か lagao. Polite ho toh ましょうか.",
+   "मित्राला मदत देऊ करताना इच्छादर्शक रूपाला か जोडा. नम्रपणे ましょうか म्हणा."
+  ],
+  "examples": [
+   [
+    "その箱、持とうか。",
+    "そのはこ、もとうか。",
+    [
+     "Shall I carry that box for you?",
+     "वह डिब्बा मैं उठाऊँ?",
+     "Woh box main uthaaun?",
+     "तो खोका मी उचलू का?"
+    ]
+   ]
+  ],
+  "gap": [
+   "手伝いましょうか → 手伝＿か。",
+   "おう",
+   [
+    "いう",
+    "うよう",
+    "てよう"
+   ],
+   [
+    "The volitional of 手伝う is 手伝おう.",
+    "手伝う का इच्छासूचक रूप 手伝おう है।",
+    "手伝う ka volitional 手伝おう hai.",
+    "手伝う चे इच्छादर्शक रूप 手伝おう आहे."
+   ]
+  ],
+  "read": [
+   "「今から駅に行くけど、車で送ろうか。」「ありがとう。でも今日は歩きたいから、大丈夫。」",
+   "いまからえきにいくけど、くるまでおくろうか。ありがとう。でもきょうはあるきたいから、だいじょうぶ。",
+   "二人目の人はどうしますか。",
+   "歩いて行く",
+   [
+    "車に乗る",
+    "家で待つ",
+    "自転車で行く"
+   ],
+   [
+    "The second speaker politely declines the lift and wants to walk.",
+    "दूसरा व्यक्ति गाड़ी का प्रस्ताव ठुकराकर पैदल जाना चाहता है।",
+    "Doosra speaker lift mana karke paidal jaana chahta hai.",
+    "दुसरी व्यक्ती गाडीऐवजी चालत जाणार आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R32",
+  "parent": "N4-32",
+  "title": [
+   "Wishing someone well",
+   "शुभकामना",
+   "Kisi ke liye wish karna",
+   "शुभेच्छा"
+  ],
+  "rule": "普通形 ＋ といいですね",
+  "explain": [
+   "Use a positive possibility followed by といいですね to express hope for someone else. The outcome is beyond your direct control.",
+   "दूसरे के लिए अच्छी बात की आशा जताने को उसके बाद といいですね कहें। परिणाम आपके हाथ में नहीं है।",
+   "Kisi aur ke liye achhi umeed dikhane ko といいですね bolo. Result tumhare haath mein nahi hai.",
+   "दुसऱ्यासाठी चांगली आशा व्यक्त करताना といいですね म्हणा. निकाल तुमच्या हातात नसतो."
+  ],
+  "examples": [
+   [
+    "明日は晴れるといいですね。",
+    "あしたははれるといいですね。",
+    [
+     "I hope it’s sunny tomorrow.",
+     "उम्मीद है कल धूप निकलेगी।",
+     "Umeed hai kal dhoop niklegi.",
+     "उद्या ऊन पडले तर छान होईल."
+    ]
+   ]
+  ],
+  "gap": [
+   "試験に受かる＿いいですね。",
+   "と",
+   [
+    "を",
+    "の",
+    "に"
+   ],
+   [
+    "The plain form 受かる connects to the wish with と.",
+    "सामान्य रूप 受かる को इच्छा से と जोड़ता है।",
+    "受かる ke baad wish ke liye と lagao.",
+    "受かる नंतर आशा दाखवण्यासाठी と येते."
+   ]
+  ],
+  "read": [
+   "「来週、妹が国に帰ります。まだ飛行機の切符が取れません。」「そうですか。早く取れるといいですね。」",
+   "らいしゅう、いもうとがくににかえります。まだひこうきのきっぷがとれません。そうですか。はやくとれるといいですね。",
+   "何を願っていますか。",
+   "切符がすぐに取れること",
+   [
+    "妹が日本に残ること",
+    "飛行機が遅れること",
+    "旅行が終わること"
+   ],
+   [
+    "まだ means the ticket is still unavailable. Getting it soon is the wish.",
+    "まだ बताता है कि टिकट अभी नहीं मिला। आशा है कि जल्दी मिल जाए।",
+    "まだ matlab abhi ticket nahi mila. Wish hai ki jaldi mile.",
+    "まだ म्हणजे तिकीट अजून मिळाले नाही. ते लवकर मिळावे अशी इच्छा आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R33",
+  "parent": "N4-33",
+  "title": [
+   "Receiving a gift",
+   "उपहार मिलना",
+   "Gift milna",
+   "भेट मिळणे"
+  ],
+  "rule": "人が ＋ 私に ＋ Nをくれる",
+  "explain": [
+   "With くれる the giver is the subject. The gift comes to you or someone in your circle. Use a noun before を for the gift.",
+   "くれる में देने वाला कर्ता है। चीज़ आपको या आपके किसी करीबी को मिलती है। चीज़ के बाद を लगाएँ।",
+   "くれる mein dene wala subject hai. Gift tumhe ya kisi apne ko milta hai. Gift ke baad を lagao.",
+   "くれる मध्ये देणारा कर्ता असतो. भेट तुम्हाला किंवा जवळच्या व्यक्तीला मिळते. वस्तूनंतर を लावा."
+  ],
+  "examples": [
+   [
+    "友達が私に花をくれました。",
+    "ともだちがわたしにはなをくれました。",
+    [
+     "A friend gave me flowers.",
+     "दोस्त ने मुझे फूल दिए।",
+     "Dost ne mujhe phool diye.",
+     "मित्राने मला फुले दिली."
+    ]
+   ]
+  ],
+  "gap": [
+   "祖母が私に時計を＿。",
+   "くれました",
+   [
+    "もらいました",
+    "いただきました",
+    "あげました"
+   ],
+   [
+    "The gift moves toward 私. With 祖母 as giver, choose くれました.",
+    "दादी ने मुझे दिया, इसलिए くれました चुनें।",
+    "Daadi ne mujhe diya, isliye くれました.",
+    "आजीने मला दिले म्हणून くれました निवडा."
+   ]
+  ],
+  "read": [
+   "誕生日に兄が私に本をくれました。私はその本を読んでから、妹に貸しました。",
+   "たんじょうびにあにがわたしにほんをくれました。わたしはそのほんをよんでから、いもうとにかしました。",
+   "本をくれたのは誰ですか。",
+   "兄",
+   [
+    "妹",
+    "私",
+    "母"
+   ],
+   [
+    "The older brother gave the gift. The younger sister borrowed it later.",
+    "बड़े भाई ने किताब दी। छोटी बहन ने बाद में उधार ली।",
+    "Bade bhai ne gift diya. Chhoti behen ne baad mein udhaar liya.",
+    "मोठ्या भावाने भेट दिली. नंतर धाकट्या बहिणीने ती उसनी घेतली."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R34",
+  "parent": "N4-34",
+  "title": [
+   "The recipient’s view",
+   "लेने वाले की नज़र से",
+   "Receiver ki taraf se",
+   "घेणाऱ्याच्या दृष्टीने"
+  ],
+  "rule": "人に／から ＋ Nをもらう",
+  "explain": [
+   "With もらう the recipient is the subject. Mark the giver with に or から. For a gift from an organization, から is natural.",
+   "もらう में पाने वाला कर्ता है। देने वाले के साथ に या から लगाएँ। संस्था से मिलने पर から स्वाभाविक है।",
+   "もらう mein receiver subject hai. Dene wale ke saath に ya から lagao. Organization ke liye から natural hai.",
+   "もらう मध्ये घेणारा कर्ता असतो. देणाऱ्याला に किंवा から जोडा. संस्थेसाठी から सहज वाटते."
+  ],
+  "examples": [
+   [
+    "会社から新しいパソコンをもらいました。",
+    "かいしゃからあたらしいぱそこんをもらいました。",
+    [
+     "I received a new computer from work.",
+     "मुझे कंपनी से नया कंप्यूटर मिला।",
+     "Company se naya computer mila.",
+     "मला कंपनीकडून नवा संगणक मिळाला."
+    ]
+   ]
+  ],
+  "gap": [
+   "私は父＿カメラをもらいました。",
+   "から",
+   [
+    "へ",
+    "を",
+    "が"
+   ],
+   [
+    "父 is the source of the camera, so から fits.",
+    "कैमरा पिताजी से मिला है, इसलिए から लगाएँ।",
+    "Camera papa se mila, isliye から.",
+    "कॅमेरा बाबांकडून मिळाला म्हणून から येते."
+   ]
+  ],
+  "read": [
+   "先月、私は先生から日本語の辞書をもらいました。昨日、友達にもらったのは英語の辞書です。",
+   "せんげつ、わたしはせんせいからにほんごのじしょをもらいました。きのう、ともだちにもらったのはえいごのじしょです。",
+   "先生から何をもらいましたか。",
+   "日本語の辞書",
+   [
+    "英語の辞書",
+    "日本語の新聞",
+    "英語の本"
+   ],
+   [
+    "The teacher gave the Japanese dictionary. The English one came from a friend.",
+    "जापानी शब्दकोश शिक्षक से मिला। अंग्रेज़ी वाला दोस्त से मिला।",
+    "Japanese dictionary teacher se mili. English waali dost se.",
+    "शिक्षकांकडून जपानी शब्दकोश मिळाला. इंग्रजीचा मित्राकडून मिळाला."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R36",
+  "parent": "N4-36",
+  "title": [
+   "A polite request",
+   "विनम्र अनुरोध",
+   "Polite request",
+   "नम्र विनंती"
+  ],
+  "rule": "Vて ＋ もらえませんか",
+  "explain": [
+   "This negative potential question asks whether someone could do you a favor. ていただけませんか adds more deference.",
+   "यह प्रश्न पूछता है कि क्या कोई आपकी मदद करेगा। ていただけませんか में और सम्मान है।",
+   "Negative potential question se favour maangte hain. ていただけませんか aur respectful hai.",
+   "नकारार्थी शक्यतादर्शक प्रश्नातून मदत मागता येते. ていただけませんか अधिक आदर दाखवते."
+  ],
+  "examples": [
+   [
+    "少しゆっくり話してもらえませんか。",
+    "すこしゆっくりはなしてもらえませんか。",
+    [
+     "Could you speak a little more slowly?",
+     "क्या आप ज़रा धीरे बोल सकते हैं?",
+     "Thoda dheere bol sakte hain?",
+     "जरा हळू बोलाल का?"
+    ]
+   ]
+  ],
+  "gap": [
+   "窓を＿もらえませんか。",
+   "閉めて",
+   [
+    "閉める",
+    "閉めた",
+    "閉めます"
+   ],
+   [
+    "The favor needs the て-form 閉めて.",
+    "अनुरोध में て रूप 閉めて चाहिए।",
+    "Request ke liye て-form 閉めて chahiye.",
+    "विनंतीसाठी 閉めて हे て रूप हवे."
+   ]
+  ],
+  "read": [
+   "「明日の会議、十時からですね。病院に行くので、十一時からに変えてもらえませんか。」「分かりました。みんなに連絡します。」",
+   "あしたのかいぎ、じゅうじからですね。びょういんにいくので、じゅういちじからにかえてもらえませんか。わかりました。みんなにれんらくします。",
+   "何を頼みましたか。",
+   "会議を一時間遅くすること",
+   [
+    "病院に電話すること",
+    "会議を一時間早くすること",
+    "会議をやめること"
+   ],
+   [
+    "The proposed start moves from ten to eleven.",
+    "बैठक दस के बजाय ग्यारह बजे शुरू करने का अनुरोध है।",
+    "Meeting das se gyaarah baje shift karne ko kaha.",
+    "बैठक दहाऐवजी अकराला सुरू करण्याची विनंती आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R39",
+  "parent": "N4-39",
+  "title": [
+   "What happened to the door?",
+   "दरवाज़े की स्थिति",
+   "Darwaaze ki haalat",
+   "दाराची स्थिती"
+  ],
+  "rule": "自動詞が示す状態 ／ 他動詞てある",
+  "explain": [
+   "ドアが開いている describes a door being open. ドアが開けてある implies someone opened it on purpose and left it that way.",
+   "ドアが開いている बस दरवाज़ा खुला होने की स्थिति है। ドアが開けてある में किसी ने जानबूझकर खुला रखा है।",
+   "ドアが開いている matlab door khula hai. ドアが開けてある mein kisi ne jaanboojhkar use khula rakha hai.",
+   "ドアが開いている म्हणजे दार उघडे आहे. ドアが開けてある म्हणजे कोणी ते मुद्दाम उघडे ठेवले आहे."
+  ],
+  "examples": [
+   [
+    "玄関の電気がついています。",
+    "げんかんのでんきがついています。",
+    [
+     "The entrance light is on.",
+     "प्रवेश द्वार की बत्ती जल रही है।",
+     "Entrance ki light jal rahi hai.",
+     "प्रवेशद्वाराचा दिवा लागलेला आहे."
+    ]
+   ]
+  ],
+  "gap": [
+   "風で窓が自然に＿。",
+   "開きました",
+   [
+    "開けました",
+    "開けてあります",
+    "開けておきました"
+   ],
+   [
+    "The wind pushed the window open. Use intransitive 開く, read あく.",
+    "हवा से खिड़की खुद खुली। यहाँ अकर्मक 開く को あく पढ़ें।",
+    "Hawa se khidki khud khuli. Intransitive 開く ko あく padho.",
+    "वाऱ्याने खिडकी आपोआप उघडली. अकर्मक 開く चा उच्चार あく आहे."
+   ]
+  ],
+  "read": [
+   "朝、台所の窓が開いていました。母に聞くと、「料理のにおいがするから、開けてあるの」と言いました。",
+   "あさ、だいどころのまどがあいていました。ははにきくと、りょうりのにおいがするから、あけてあるのといいました。",
+   "なぜ窓が開いていましたか。",
+   "母がにおいを外に出すため",
+   [
+    "風が吹いたため",
+    "窓が壊れたため",
+    "雨が降ったため"
+   ],
+   [
+    "The mother explains her intention. 開けてある shows a deliberate choice.",
+    "माँ ने गंध बाहर जाने के लिए खिड़की खुली रखी। 開けてある से इरादा पता चलता है।",
+    "Maa ne smell baahar jaane ke liye khidki khuli rakhi. 開けてある intention dikhata hai.",
+    "वास बाहेर जावा म्हणून आईने खिडकी उघडी ठेवली. 開けてある हेतू दाखवते."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R40",
+  "parent": "N4-40",
+  "title": [
+   "Already or not yet",
+   "हो गया या अभी बाकी है",
+   "Ho gaya ya baaki hai",
+   "झाले की अजून बाकी"
+  ],
+  "rule": "もうVた ／ まだVていない",
+  "explain": [
+   "Answer もう～ましたか with まだ～ていません if the action is still pending. もう～ました means it is complete.",
+   "अगर काम बाकी है तो もう～ましたか का जवाब まだ～ていません से दें। もう～ました काम पूरा होना बताता है।",
+   "Kaam baaki hai toh もう～ましたか ka jawab まだ～ていません se do. もう～ました matlab ho gaya.",
+   "काम बाकी असल्यास もう～ましたか ला まだ～ていません असे उत्तर द्या. もう～ました म्हणजे पूर्ण झाले."
+  ],
+  "examples": [
+   [
+    "まだ切符を買っていません。",
+    "まだきっぷをかっていません。",
+    [
+     "I haven’t bought the ticket yet.",
+     "मैंने अभी तक टिकट नहीं खरीदा।",
+     "Abhi tak ticket nahi kharida.",
+     "मी अजून तिकीट घेतलेले नाही."
+    ]
+   ]
+  ],
+  "gap": [
+   "「もう帰りましたか。」「いいえ、まだ＿いません。」",
+   "帰って",
+   [
+    "帰る",
+    "帰り",
+    "帰った"
+   ],
+   [
+    "Use the て-form 帰って before いません.",
+    "いません के पहले 帰って लगाएँ।",
+    "いません se pehle 帰って lagao.",
+    "いません आधी 帰って वापरा."
+   ]
+  ],
+  "read": [
+   "宿題の作文はもう書きました。でも、まだ先生に送っていません。今からもう一度読んで、それから送ります。",
+   "しゅくだいのさくぶんはもうかきました。でも、まだせんせいにおくっていません。いまからもういちどよんで、それからおくります。",
+   "もう終わったことは何ですか。",
+   "作文を書くこと",
+   [
+    "先生に送ること",
+    "先生に聞くこと",
+    "作文をもう一度読むこと"
+   ],
+   [
+    "Writing is finished. Reading again and sending it are still to come.",
+    "लिखना पूरा है। फिर से पढ़ना और भेजना बाकी है।",
+    "Likhna ho gaya. Dobara padhna aur bhejna baaki hai.",
+    "लिहून झाले. पुन्हा वाचणे आणि पाठवणे बाकी आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R48",
+  "parent": "N4-48",
+  "title": [
+   "Doing one thing too often",
+   "बार-बार एक ही काम",
+   "Bas ek hi kaam karna",
+   "सारखी एकच कृती"
+  ],
+  "rule": "Vて ＋ ばかりいる",
+  "explain": [
+   "A て-form plus ばかりいる highlights a repeated behavior and often carries criticism. A noun before ばかり singles out a thing instead.",
+   "て रूप और ばかりいる बार-बार होने वाले व्यवहार पर, अक्सर आलोचना के साथ, ज़ोर देते हैं। संज्ञा के बाद ばかり एक चीज़ को अलग दिखाता है।",
+   "て-form + ばかりいる se repeated habit par complaint ho sakti hai. Noun ke baad ばかり ek cheez par focus karta hai.",
+   "て रूप व ばかりいる मुळे वारंवार होणाऱ्या कृतीवर, अनेकदा नाराजीने, भर येतो. नामानंतर ばかり वस्तूवर भर देते."
+  ],
+  "examples": [
+   [
+    "弟はゲームをしてばかりいます。",
+    "おとうとはげーむをしてばかりいます。",
+    [
+     "My brother spends all his time gaming.",
+     "मेरा छोटा भाई बस गेम खेलता रहता है।",
+     "Chhota bhai bas games khelta rehta hai.",
+     "माझा धाकटा भाऊ सारखा खेळत बसतो."
+    ]
+   ]
+  ],
+  "gap": [
+   "休みの日は家で＿ばかりいる。",
+   "寝て",
+   [
+    "寝よう",
+    "寝ます",
+    "寝れば"
+   ],
+   [
+    "寝てばかりいる describes repeatedly doing little else but sleeping.",
+    "寝てばかりいる का मतलब है कि बस सोते रहते हैं।",
+    "寝てばかりいる matlab bas sote rehna.",
+    "寝てばかりいる म्हणजे फक्त झोपत राहणे."
+   ]
+  ],
+  "read": [
+   "最近、家で動画を見てばかりいました。体を動かしたいので、今日から夕方に公園を歩くことにしました。",
+   "さいきん、いえでどうがをみてばかりいました。からだをうごかしたいので、きょうからゆうがたにこうえんをあるくことにしました。",
+   "今日から何をしますか。",
+   "夕方に公園を歩く",
+   [
+    "朝に走る",
+    "夜にゲームをする",
+    "公園で動画を撮る"
+   ],
+   [
+    "Watching videos was the old habit. 今日から introduces the change.",
+    "वीडियो देखना पुरानी आदत थी। 今日から बदलाव बताता है।",
+    "Videos dekhna pehle ki habit thi. 今日から se badlaav pata chalta hai.",
+    "व्हिडिओ पाहण्याची जुनी सवय होती. 今日から बदल दाखवते."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R55",
+  "parent": "N4-55",
+  "title": [
+   "Warning of consequences",
+   "न करने का नतीजा",
+   "Nahi kiya toh kya hoga",
+   "न केल्याचा परिणाम"
+  ],
+  "rule": "Vない ＋ と、困る結果",
+  "explain": [
+   "Add と after a plain negative to explain what will go wrong if the action is skipped. The second part describes a consequence.",
+   "सामान्य नकार के बाद と लगाकर बताएँ कि काम न करने पर क्या दिक्कत होगी। दूसरा भाग नतीजा है।",
+   "Plain negative ke baad と se batao ki kaam nahi kiya toh kya dikkat hogi. Doosra part result hai.",
+   "साध्या नकारानंतर と लावून कृती टाळल्यास काय अडचण येईल ते सांगा. दुसरा भाग परिणाम दाखवतो."
+  ],
+  "examples": [
+   [
+    "急がないと、バスに遅れます。",
+    "いそがないと、ばすにおくれます。",
+    [
+     "If we don’t hurry, we’ll miss the bus.",
+     "जल्दी नहीं की तो बस छूट जाएगी।",
+     "Jaldi nahi ki toh bus chhoot jaayegi.",
+     "घाई केली नाही तर बस चुकेल."
+    ]
+   ]
+  ],
+  "gap": [
+   "「急ぐ」の否定形 → ＿と、間に合いません。",
+   "急がない",
+   [
+    "急ぎない",
+    "急ぐない",
+    "急いない"
+   ],
+   [
+    "急ぐ changes ぐ to が before ない.",
+    "急ぐ में ない से पहले ぐ का が होता है।",
+    "急ぐ mein ない se pehle ぐ se が banta hai.",
+    "急ぐ मधील ぐ चे ない आधी が होते."
+   ]
+  ],
+  "read": [
+   "この店は昼になると、とても混みます。十一時半までに行かないと、長い時間待つことになります。",
+   "このみせはひるになると、とてもこみます。じゅういちじはんまでにいかないと、ながいじかんまつことになります。",
+   "待ちたくない人はいつまでに行くといいですか。",
+   "十一時半",
+   [
+    "十二時",
+    "十二時半",
+    "一時"
+   ],
+   [
+    "十一時半までに is the suggested deadline to avoid a long wait.",
+    "लंबे इंतज़ार से बचने के लिए साढ़े ग्यारह तक जाएँ।",
+    "Lamba wait bachane ke liye saadhe gyaarah tak jaao.",
+    "जास्त थांबावे लागू नये म्हणून साडेअकरापर्यंत जा."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R59",
+  "parent": "N4-59",
+  "title": [
+   "Asking for an opinion",
+   "राय पूछना",
+   "Raay poochhna",
+   "मत विचारणे"
+  ],
+  "rule": "普通形 ＋ と思いますか",
+  "explain": [
+   "Put か on 思います to ask for a view. Keep the idea before と in plain form, including だ for a noun.",
+   "राय पूछने के लिए 思います के बाद か जोड़ें। と से पहले सामान्य रूप लें। संज्ञा के साथ だ रखें।",
+   "Raay poochhne ko 思います par か lagao. と ke pehle plain form rakho. Noun ke saath だ lagao.",
+   "मत विचारायला 思います नंतर か लावा. と आधी साधे रूप ठेवा. नामासोबत だ वापरा."
+  ],
+  "examples": [
+   [
+    "どの色が一番いいと思いますか。",
+    "どのいろがいちばんいいとおもいますか。",
+    [
+     "Which color do you think is best?",
+     "आपको कौन सा रंग सबसे अच्छा लगता है?",
+     "Aapko kaunsa rang sabse achha lagta hai?",
+     "तुम्हाला कोणता रंग सर्वांत चांगला वाटतो?"
+    ]
+   ]
+  ],
+  "gap": [
+   "これは誰のかばん＿と思いますか。",
+   "だ",
+   [
+    "ですか",
+    "な",
+    "を"
+   ],
+   [
+    "A noun before the quotation particle needs plain だ here.",
+    "यहाँ と के पहले संज्ञा के साथ だ चाहिए।",
+    "Yahan noun ke baad と se pehle だ chahiye.",
+    "इथे と पूर्वी नामासोबत だ लागते."
+   ]
+  ],
+  "read": [
+   "「新しい図書館はどこがいいと思いますか。」「駅の近くがいいです。学校からも家からも行きやすいですから。」",
+   "あたらしいとしょかんはどこがいいとおもいますか。えきのちかくがいいです。がっこうからもいえからもいきやすいですから。",
+   "駅の近くを選んだ理由は何ですか。",
+   "二つの場所から通いやすい",
+   [
+    "家の中にある",
+    "静かで安い",
+    "店が多い"
+   ],
+   [
+    "Both school and home are convenient starting points.",
+    "स्कूल और घर दोनों से पहुँचना आसान है।",
+    "School aur ghar dono se jaana aasaan hai.",
+    "शाळा आणि घर या दोन्हीकडून जाणे सोपे आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R63",
+  "parent": "N4-63",
+  "title": [
+   "Visibility or an opportunity",
+   "दिखना या देख पाना",
+   "Dikhna ya dekh paana",
+   "दिसणे की पाहता येणे"
+  ],
+  "rule": "Nが ＋ 見える ／ 見られる",
+  "explain": [
+   "見える means something is in sight. 見られる can mean you have a chance or permission to see it.",
+   "見える का मतलब नज़र आना है। 見られる देखने का अवसर या अनुमति भी बता सकता है।",
+   "見える matlab nazar aana. 見られる ka matlab dekhne ka mauka ya permission bhi hai.",
+   "見える म्हणजे दिसणे. 見られる म्हणजे पाहण्याची संधी किंवा परवानगी असू शकते."
+  ],
+  "examples": [
+   [
+    "晴れた朝は窓から山が見えます。",
+    "はれたあさはまどからやまがみえます。",
+    [
+     "On clear mornings I can see the mountains from the window.",
+     "साफ़ सुबह में खिड़की से पहाड़ दिखते हैं।",
+     "Clear mornings mein khidki se pahaad dikhte hain.",
+     "स्वच्छ सकाळी खिडकीतून डोंगर दिसतात."
+    ]
+   ]
+  ],
+  "gap": [
+   "暗くて足元がよく＿。",
+   "見えません",
+   [
+    "見せます",
+    "見ませんでしたか",
+    "見たいです"
+   ],
+   [
+    "Darkness affects what is visible. Use 見えません.",
+    "अँधेरे में दिखता नहीं है। 見えません लगाएँ।",
+    "Andhere mein dikhta nahi. 見えません lagao.",
+    "अंधारात दिसत नाही. 見えません वापरा."
+   ]
+  ],
+  "read": [
+   "このホテルの東側の部屋からは海が見えます。西側からは町が見えます。私は朝、海を見たいので東側を予約しました。",
+   "このほてるのひがしがわのへやからはうみがみえます。にしがわからはまちがみえます。わたしはあさ、うみをみたいのでひがしがわをよやくしました。",
+   "予約した部屋から何が見えますか。",
+   "海",
+   [
+    "山",
+    "町だけ",
+    "湖"
+   ],
+   [
+    "The speaker booked the east side for the view of the sea.",
+    "समुद्र देखने के लिए पूर्व दिशा का कमरा चुना।",
+    "Samundar dekhne ke liye east side book ki.",
+    "समुद्र दिसावा म्हणून पूर्वेकडची खोली घेतली."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R70",
+  "parent": "N4-70",
+  "title": [
+   "No intention",
+   "इरादा नहीं",
+   "Iraada nahi",
+   "हेतू नाही"
+  ],
+  "rule": "Vる ＋ つもりはない",
+  "explain": [
+   "Use a dictionary form plus つもりはない to deny any intention. Vないつもり states a plan to avoid the action.",
+   "शब्दकोश रूप के बाद つもりはない से इरादा न होना जताएँ। Vないつもり से काम न करने का फैसला दिखता है।",
+   "Dictionary form + つもりはない se iraade ko deny karo. Vないつもり se kaam nahi karne ka plan dikhata hai.",
+   "शब्दकोश रूपानंतर つもりはない म्हटल्यास तो हेतू नाही हे कळते. Vないつもり म्हणजे कृती टाळण्याचा बेत."
+  ],
+  "examples": [
+   [
+    "今の仕事を辞めるつもりはありません。",
+    "いまのしごとをやめるつもりはありません。",
+    [
+     "I have no intention of quitting my current job.",
+     "अभी की नौकरी छोड़ने का मेरा इरादा नहीं है।",
+     "Abhi waali job chhodne ka iraada nahi hai.",
+     "सध्याची नोकरी सोडण्याचा माझा विचार नाही."
+    ]
+   ]
+  ],
+  "gap": [
+   "車を＿つもりはありません。",
+   "売る",
+   [
+    "売ります",
+    "売って",
+    "売ろう"
+   ],
+   [
+    "Use the dictionary form 売る immediately before つもり.",
+    "つもり से ठीक पहले 売る लगाएँ।",
+    "つもり ke just pehle 売る lagao.",
+    "つもり च्या आधी 売る वापरा."
+   ]
+  ],
+  "read": [
+   "来年は東京で働きます。車を持っていきますが、新しい車を買うつもりはありません。今の車が好きです。",
+   "らいねんはとうきょうではたらきます。くるまをもっていきますが、あたらしいくるまをかうつもりはありません。いまのくるまがすきです。",
+   "来年、車はどうしますか。",
+   "今の車を持っていく",
+   [
+    "新しい車を買う",
+    "今の車を売る",
+    "車を借りる"
+   ],
+   [
+    "The speaker likes the current car and will take it along.",
+    "वर्तमान गाड़ी पसंद है और उसे साथ ले जाएँगे।",
+    "Abhi waali car pasand hai, use saath le jaayenge.",
+    "सध्याची गाडी आवडते आणि ती सोबत नेणार आहेत."
+   ]
+  ]
+ },
+ {
+  "id": "N4-R74",
+  "parent": "N4-74",
+  "title": [
+   "A sudden start",
+   "अचानक शुरुआत",
+   "Achanak shuruaat",
+   "अचानक सुरुवात"
+  ],
+  "rule": "Vます − ます ＋ 出す",
+  "explain": [
+   "Attach 出す to the verb stem when an action starts abruptly. 始める also covers gradual or planned beginnings.",
+   "अचानक शुरू होने पर क्रिया के ます मूल में 出す लगाएँ। 始める धीरे या योजना से शुरू होने पर भी चलता है।",
+   "Achanak shuruaat ke liye verb stem + 出す. 始める gradual ya planned start ke liye bhi chalta hai.",
+   "अचानक सुरुवातीसाठी ます काढून 出す लावा. हळूहळू किंवा ठरवून सुरू केले तरी 始める चालते."
+  ],
+  "examples": [
+   [
+    "赤ちゃんが急に泣き出しました。",
+    "あかちゃんがきゅうになきだしました。",
+    [
+     "The baby suddenly started crying.",
+     "बच्चा अचानक रोने लगा।",
+     "Baby achanak rone laga.",
+     "बाळ अचानक रडू लागले."
+    ]
+   ]
+  ],
+  "gap": [
+   "駅を出ると、雨が＿出しました。",
+   "降り",
+   [
+    "降る",
+    "降って",
+    "降った"
+   ],
+   [
+    "The stem 降り joins 出しました.",
+    "降り मूल के बाद 出しました आता है।",
+    "降り stem ke baad 出しました aata hai.",
+    "降り या रूपाला 出しました जोडतात."
+   ]
+  ],
+  "read": [
+   "運動場でサッカーをしていたら、急に雨が降り出しました。みんなで体育館に入って、そこで練習を続けました。",
+   "うんどうじょうでさっかーをしていたら、きゅうにあめがふりだしました。みんなでたいいくかんにはいって、そこでれんしゅうをつづけました。",
+   "雨が降り出した後、みんなはどうしましたか。",
+   "体育館で練習した",
+   [
+    "すぐ家へ帰った",
+    "外で練習を続けた",
+    "試合を見に行った"
+   ],
+   [
+    "The group moved inside and kept training. そこで refers to the gym.",
+    "सब अंदर जाकर अभ्यास करते रहे। そこで का अर्थ यहाँ खेल भवन है।",
+    "Sab andar jaakar practice karte rahe. そこで ka matlab gym hai.",
+    "सगळे आत जाऊन सराव करत राहिले. そこで म्हणजे व्यायामशाळेत."
+   ]
+  ]
+ }
+]

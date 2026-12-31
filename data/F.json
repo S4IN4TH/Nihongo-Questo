@@ -1,0 +1,4015 @@
+[
+ {
+  "id": "F-01",
+  "title": [
+   "Five vowels",
+   "पाँच स्वर",
+   "Paanch vowels",
+   "पाच स्वर"
+  ],
+  "rule": "あ　い　う　え　お",
+  "explain": [
+   "Read left to right. Give each kana one steady beat. Say a, i, u, e, o with a relaxed jaw.",
+   "बाएँ से दाएँ पढ़ें। हर काना को एक ताल दें। जबड़ा ढीला रखकर अ, इ, उ, ए, ओ बोलें।",
+   "Left se right padho. Har kana ko ek beat do. Jaw relax karke a, i, u, e, o bolo.",
+   "डावीकडून उजवीकडे वाचा. प्रत्येक कानाला एक ठेका द्या. जबडा सैल ठेवून अ, इ, उ, ए, ओ म्हणा."
+  ],
+  "tip": [
+   "Keep the lips loose for う. In あお, hear two beats.",
+   "う में होंठ न गोल करें। あお दो ताल में बोलें।",
+   "う bolte waqt lips round mat karo. あお mein do beats hain.",
+   "う साठी ओठांचा चंबू करू नका. あお दोन ठेक्यांत म्हणा."
+  ],
+  "words": [
+   [
+    "あ",
+    "あ",
+    [
+     "a",
+     "a",
+     "a",
+     "a"
+    ]
+   ],
+   [
+    "い",
+    "い",
+    [
+     "i",
+     "i",
+     "i",
+     "i"
+    ]
+   ],
+   [
+    "う",
+    "う",
+    [
+     "u",
+     "u",
+     "u",
+     "u"
+    ]
+   ],
+   [
+    "え",
+    "え",
+    [
+     "e",
+     "e",
+     "e",
+     "e"
+    ]
+   ],
+   [
+    "お",
+    "お",
+    [
+     "o",
+     "o",
+     "o",
+     "o"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "あお",
+    "あお",
+    [
+     "blue",
+     "नीला",
+     "neela",
+     "निळा"
+    ]
+   ],
+   [
+    "いえ",
+    "いえ",
+    [
+     "house",
+     "घर",
+     "ghar",
+     "घर"
+    ]
+   ]
+  ],
+  "gap": [
+   "a · i · ＿ · e · o",
+   "う",
+   [
+    "あ",
+    "え",
+    "お"
+   ],
+   [
+    "Read left to right. Give each kana one steady beat. Say a, i, u, e, o with a relaxed jaw.",
+    "बाएँ से दाएँ पढ़ें। हर काना को एक ताल दें। जबड़ा ढीला रखकर अ, इ, उ, ए, ओ बोलें।",
+    "Left se right padho. Har kana ko ek beat do. Jaw relax karke a, i, u, e, o bolo.",
+    "डावीकडून उजवीकडे वाचा. प्रत्येक कानाला एक ठेका द्या. जबडा सैल ठेवून अ, इ, उ, ए, ओ म्हणा."
+   ]
+  ],
+  "read": [
+   "いえ",
+   "いえ",
+   "いえ → ？",
+   "i-e",
+   [
+    "a-o",
+    "e-i",
+    "u-e"
+   ],
+   [
+    "い is i and え is e.",
+    "い का स्वर इ और え का ए है।",
+    "い ka sound i aur え ka e hai.",
+    "い चा उच्चार इ व え चा ए आहे."
+   ]
+  ],
+  "kana": true
+ },
+ {
+  "id": "F-02",
+  "title": [
+   "Hiragana · K and S",
+   "हिरागाना · K और S",
+   "Hiragana · K aur S",
+   "हिरागाना · K व S"
+  ],
+  "rule": "かきくけこ　さしすせそ",
+  "explain": [
+   "Use the same vowel order after k and s. The second S sound is shi.",
+   "K और S के साथ स्वरों का वही क्रम रखें। S का दूसरा स्वर शि है।",
+   "K aur S ke saath wahi vowel order rakho. S ka doosra sound shi hai.",
+   "K आणि S नंतर तेच स्वर त्याच क्रमाने घ्या. S चा दुसरा उच्चार शि आहे."
+  ],
+  "tip": [
+   "き may have a gap above its curved bottom in handwriting.",
+   "हाथ से लिखे き में नीचे का घुमाव अलग हो सकता है।",
+   "Handwriting mein き ka neeche ka curve alag ho sakta hai.",
+   "हस्ताक्षरात き चा खालचा वळसा वेगळा असू शकतो."
+  ],
+  "words": [
+   [
+    "か",
+    "か",
+    [
+     "ka",
+     "ka",
+     "ka",
+     "ka"
+    ]
+   ],
+   [
+    "き",
+    "き",
+    [
+     "ki",
+     "ki",
+     "ki",
+     "ki"
+    ]
+   ],
+   [
+    "く",
+    "く",
+    [
+     "ku",
+     "ku",
+     "ku",
+     "ku"
+    ]
+   ],
+   [
+    "け",
+    "け",
+    [
+     "ke",
+     "ke",
+     "ke",
+     "ke"
+    ]
+   ],
+   [
+    "こ",
+    "こ",
+    [
+     "ko",
+     "ko",
+     "ko",
+     "ko"
+    ]
+   ],
+   [
+    "さ",
+    "さ",
+    [
+     "sa",
+     "sa",
+     "sa",
+     "sa"
+    ]
+   ],
+   [
+    "し",
+    "し",
+    [
+     "shi",
+     "shi",
+     "shi",
+     "shi"
+    ]
+   ],
+   [
+    "す",
+    "す",
+    [
+     "su",
+     "su",
+     "su",
+     "su"
+    ]
+   ],
+   [
+    "せ",
+    "せ",
+    [
+     "se",
+     "se",
+     "se",
+     "se"
+    ]
+   ],
+   [
+    "そ",
+    "そ",
+    [
+     "so",
+     "so",
+     "so",
+     "so"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "かさ",
+    "かさ",
+    [
+     "umbrella",
+     "छाता",
+     "chhata",
+     "छत्री"
+    ]
+   ],
+   [
+    "すし",
+    "すし",
+    [
+     "sushi",
+     "सुशी",
+     "sushi",
+     "सुशी"
+    ]
+   ]
+  ],
+  "gap": [
+   "さ　＿　す　せ　そ",
+   "し",
+   [
+    "い",
+    "さ",
+    "き"
+   ],
+   [
+    "Use the same vowel order after k and s. The second S sound is shi.",
+    "K और S के साथ स्वरों का वही क्रम रखें। S का दूसरा स्वर शि है।",
+    "K aur S ke saath wahi vowel order rakho. S ka doosra sound shi hai.",
+    "K आणि S नंतर तेच स्वर त्याच क्रमाने घ्या. S चा दुसरा उच्चार शि आहे."
+   ]
+  ],
+  "read": [
+   "すし",
+   "すし",
+   "すし → ？",
+   "su-shi",
+   [
+    "su-ki",
+    "sa-shi",
+    "shi-su"
+   ],
+   [
+    "す comes before し.",
+    "पहले す फिर し।",
+    "Pehle す phir し.",
+    "आधी す मग し."
+   ]
+  ],
+  "kana": true
+ },
+ {
+  "id": "F-03",
+  "title": [
+   "Hiragana · T and N",
+   "हिरागाना · T और N",
+   "Hiragana · T aur N",
+   "हिरागाना · T व N"
+  ],
+  "rule": "たちつてと　なにぬねの",
+  "explain": [
+   "Read ち as chi and つ as tsu. The N row follows the regular order.",
+   "ち को चि, つ को त्सु पढ़ें। N पंक्ति का क्रम सामान्य है।",
+   "ち ko chi aur つ ko tsu padho. N row regular hai.",
+   "ち चा उच्चार चि, つ चा त्सु. N ओळ नेहमीच्या क्रमाने वाचा."
+  ],
+  "tip": [
+   "Start つ with a brief t sound.",
+   "つ में पहले हल्की त बोलें।",
+   "つ ko chhote t se shuru karo.",
+   "つ च्या आधी हलका त येतो."
+  ],
+  "words": [
+   [
+    "た",
+    "た",
+    [
+     "ta",
+     "ta",
+     "ta",
+     "ta"
+    ]
+   ],
+   [
+    "ち",
+    "ち",
+    [
+     "chi",
+     "chi",
+     "chi",
+     "chi"
+    ]
+   ],
+   [
+    "つ",
+    "つ",
+    [
+     "tsu",
+     "tsu",
+     "tsu",
+     "tsu"
+    ]
+   ],
+   [
+    "て",
+    "て",
+    [
+     "te",
+     "te",
+     "te",
+     "te"
+    ]
+   ],
+   [
+    "と",
+    "と",
+    [
+     "to",
+     "to",
+     "to",
+     "to"
+    ]
+   ],
+   [
+    "な",
+    "な",
+    [
+     "na",
+     "na",
+     "na",
+     "na"
+    ]
+   ],
+   [
+    "に",
+    "に",
+    [
+     "ni",
+     "ni",
+     "ni",
+     "ni"
+    ]
+   ],
+   [
+    "ぬ",
+    "ぬ",
+    [
+     "nu",
+     "nu",
+     "nu",
+     "nu"
+    ]
+   ],
+   [
+    "ね",
+    "ね",
+    [
+     "ne",
+     "ne",
+     "ne",
+     "ne"
+    ]
+   ],
+   [
+    "の",
+    "の",
+    [
+     "no",
+     "no",
+     "no",
+     "no"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "ねこ",
+    "ねこ",
+    [
+     "cat",
+     "बिल्ली",
+     "billi",
+     "मांजर"
+    ]
+   ],
+   [
+    "つき",
+    "つき",
+    [
+     "moon",
+     "चाँद",
+     "chaand",
+     "चंद्र"
+    ]
+   ]
+  ],
+  "gap": [
+   "た　ち　＿　て　と",
+   "つ",
+   [
+    "す",
+    "ぬ",
+    "し"
+   ],
+   [
+    "Read ち as chi and つ as tsu. The N row follows the regular order.",
+    "ち को चि, つ को त्सु पढ़ें। N पंक्ति का क्रम सामान्य है।",
+    "ち ko chi aur つ ko tsu padho. N row regular hai.",
+    "ち चा उच्चार चि, つ चा त्सु. N ओळ नेहमीच्या क्रमाने वाचा."
+   ]
+  ],
+  "read": [
+   "なつ",
+   "なつ",
+   "なつ → ？",
+   "na-tsu",
+   [
+    "nu-tsu",
+    "na-su",
+    "ne-tsu"
+   ],
+   [
+    "な is na. つ is tsu.",
+    "な का ना, つ का त्सु।",
+    "な na hai, つ tsu.",
+    "な म्हणजे ना, つ म्हणजे त्सु."
+   ]
+  ],
+  "kana": true
+ },
+ {
+  "id": "F-04",
+  "title": [
+   "Hiragana · H and M",
+   "हिरागाना · H और M",
+   "Hiragana · H aur M",
+   "हिरागाना · H व M"
+  ],
+  "rule": "はひふへほ　まみむめも",
+  "explain": [
+   "The middle sound in the H row is fu. Blow gently between both lips.",
+   "H पंक्ति के बीच का स्वर फ़ु है। दोनों होंठों के बीच से हल्की हवा छोड़ें।",
+   "H row ka middle sound fu hai. Dono lips ke beech se halki hawa nikalo.",
+   "H ओळीतील मधला उच्चार फु आहे. दोन्ही ओठांतून हलकी हवा सोडा."
+  ],
+  "tip": [
+   "Avoid pressing your teeth into the lower lip for ふ.",
+   "ふ में निचले होंठ पर दाँत न लगाएँ।",
+   "ふ ke liye lower lip par teeth mat lagao.",
+   "ふ साठी खालच्या ओठाला दात लावू नका."
+  ],
+  "words": [
+   [
+    "は",
+    "は",
+    [
+     "ha",
+     "ha",
+     "ha",
+     "ha"
+    ]
+   ],
+   [
+    "ひ",
+    "ひ",
+    [
+     "hi",
+     "hi",
+     "hi",
+     "hi"
+    ]
+   ],
+   [
+    "ふ",
+    "ふ",
+    [
+     "fu",
+     "fu",
+     "fu",
+     "fu"
+    ]
+   ],
+   [
+    "へ",
+    "へ",
+    [
+     "he",
+     "he",
+     "he",
+     "he"
+    ]
+   ],
+   [
+    "ほ",
+    "ほ",
+    [
+     "ho",
+     "ho",
+     "ho",
+     "ho"
+    ]
+   ],
+   [
+    "ま",
+    "ま",
+    [
+     "ma",
+     "ma",
+     "ma",
+     "ma"
+    ]
+   ],
+   [
+    "み",
+    "み",
+    [
+     "mi",
+     "mi",
+     "mi",
+     "mi"
+    ]
+   ],
+   [
+    "む",
+    "む",
+    [
+     "mu",
+     "mu",
+     "mu",
+     "mu"
+    ]
+   ],
+   [
+    "め",
+    "め",
+    [
+     "me",
+     "me",
+     "me",
+     "me"
+    ]
+   ],
+   [
+    "も",
+    "も",
+    [
+     "mo",
+     "mo",
+     "mo",
+     "mo"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "はな",
+    "はな",
+    [
+     "flower",
+     "फूल",
+     "phool",
+     "फूल"
+    ]
+   ],
+   [
+    "ふね",
+    "ふね",
+    [
+     "boat",
+     "नाव",
+     "naav",
+     "होडी"
+    ]
+   ]
+  ],
+  "gap": [
+   "は　ひ　＿　へ　ほ",
+   "ふ",
+   [
+    "む",
+    "う",
+    "つ"
+   ],
+   [
+    "The middle sound in the H row is fu. Blow gently between both lips.",
+    "H पंक्ति के बीच का स्वर फ़ु है। दोनों होंठों के बीच से हल्की हवा छोड़ें।",
+    "H row ka middle sound fu hai. Dono lips ke beech se halki hawa nikalo.",
+    "H ओळीतील मधला उच्चार फु आहे. दोन्ही ओठांतून हलकी हवा सोडा."
+   ]
+  ],
+  "read": [
+   "みみ",
+   "みみ",
+   "みみ → ？",
+   "mi-mi",
+   [
+    "me-me",
+    "ma-mi",
+    "mu-mi"
+   ],
+   [
+    "Repeat mi twice.",
+    "मि दो बार बोलें।",
+    "Mi do baar bolo.",
+    "मि दोनदा म्हणा."
+   ]
+  ],
+  "kana": true
+ },
+ {
+  "id": "F-05",
+  "title": [
+   "Hiragana · Final rows",
+   "हिरागाना · आखिरी पंक्तियाँ",
+   "Hiragana · Aakhri rows",
+   "हिरागाना · शेवटच्या ओळी"
+  ],
+  "rule": "やゆよ　らりるれろ　わをん",
+  "explain": [
+   "Tap your tongue once for R. The nasal ん takes a beat of its own. を is written wo in this chart and normally sounds like o.",
+   "R में जीभ एक बार छुआएँ। ん की अपनी ताल है। तालिका में を को wo लिखते हैं, आम उच्चारण ओ है।",
+   "R ke liye tongue ek baar tap karo. ん ka apna beat hai. Chart mein を wo hai, usually o sunai deta hai.",
+   "R साठी जीभ एकदा हलके टेका. ん ला स्वतंत्र ठेका द्या. तक्त्यात を साठी wo आहे, उच्चार साधारण ओ."
+  ],
+  "tip": [
+   "The Y row has only ya, yu and yo in modern Japanese.",
+   "आज की Y पंक्ति में सिर्फ़ ya, yu, yo हैं।",
+   "Modern Y row mein bas ya, yu, yo hain.",
+   "आजच्या Y ओळीत फक्त ya, yu, yo आहेत."
+  ],
+  "words": [
+   [
+    "や",
+    "や",
+    [
+     "ya",
+     "ya",
+     "ya",
+     "ya"
+    ]
+   ],
+   [
+    "ゆ",
+    "ゆ",
+    [
+     "yu",
+     "yu",
+     "yu",
+     "yu"
+    ]
+   ],
+   [
+    "よ",
+    "よ",
+    [
+     "yo",
+     "yo",
+     "yo",
+     "yo"
+    ]
+   ],
+   [
+    "ら",
+    "ら",
+    [
+     "ra",
+     "ra",
+     "ra",
+     "ra"
+    ]
+   ],
+   [
+    "り",
+    "り",
+    [
+     "ri",
+     "ri",
+     "ri",
+     "ri"
+    ]
+   ],
+   [
+    "る",
+    "る",
+    [
+     "ru",
+     "ru",
+     "ru",
+     "ru"
+    ]
+   ],
+   [
+    "れ",
+    "れ",
+    [
+     "re",
+     "re",
+     "re",
+     "re"
+    ]
+   ],
+   [
+    "ろ",
+    "ろ",
+    [
+     "ro",
+     "ro",
+     "ro",
+     "ro"
+    ]
+   ],
+   [
+    "わ",
+    "わ",
+    [
+     "wa",
+     "wa",
+     "wa",
+     "wa"
+    ]
+   ],
+   [
+    "を",
+    "を",
+    [
+     "wo",
+     "wo",
+     "wo",
+     "wo"
+    ]
+   ],
+   [
+    "ん",
+    "ん",
+    [
+     "n",
+     "n",
+     "n",
+     "n"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "やま",
+    "やま",
+    [
+     "mountain",
+     "पहाड़",
+     "pahaad",
+     "डोंगर"
+    ]
+   ],
+   [
+    "ほん",
+    "ほん",
+    [
+     "book",
+     "किताब",
+     "kitaab",
+     "पुस्तक"
+    ]
+   ]
+  ],
+  "gap": [
+   "ほ ＋ ＿ → hon",
+   "ん",
+   [
+    "ぬ",
+    "を",
+    "も"
+   ],
+   [
+    "Tap your tongue once for R. The nasal ん takes a beat of its own. を is written wo in this chart and normally sounds like o.",
+    "R में जीभ एक बार छुआएँ। ん की अपनी ताल है। तालिका में を को wo लिखते हैं, आम उच्चारण ओ है।",
+    "R ke liye tongue ek baar tap karo. ん ka apna beat hai. Chart mein を wo hai, usually o sunai deta hai.",
+    "R साठी जीभ एकदा हलके टेका. ん ला स्वतंत्र ठेका द्या. तक्त्यात を साठी wo आहे, उच्चार साधारण ओ."
+   ]
+  ],
+  "read": [
+   "よる",
+   "よる",
+   "よる → ？",
+   "yo-ru",
+   [
+    "yu-ru",
+    "yo-ro",
+    "ya-ri"
+   ],
+   [
+    "よ is yo. る is ru.",
+    "よ यो है, る रु।",
+    "よ yo hai. る ru hai.",
+    "よ यो आहे. る रु आहे."
+   ]
+  ],
+  "kana": true
+ },
+ {
+  "id": "F-06",
+  "title": [
+   "Katakana · First rows",
+   "काताकाना · पहली पंक्तियाँ",
+   "Katakana · Pehli rows",
+   "काताकाना · पहिल्या ओळी"
+  ],
+  "rule": "アイウエオ　カキクケコ　サシスセソ",
+  "explain": [
+   "Katakana writes many borrowed words. The sounds match hiragana. あ and ア both represent a.",
+   "कई उधार के शब्द काताकाना में लिखते हैं। ध्वनियाँ हिरागाना जैसी हैं। あ और ア दोनों a हैं।",
+   "Bahut se borrowed words katakana mein hain. Sounds hiragana jaise hain. あ aur ア dono a hain.",
+   "परकीय शब्द अनेकदा काताकानात लिहितात. आवाज हिरागानासारखेच आहेत. あ व ア दोन्ही a."
+  ],
+  "tip": [
+   "シ and し share the sound shi.",
+   "シ और し दोनों शि हैं।",
+   "シ aur し ka sound shi hai.",
+   "シ व し चा उच्चार शि आहे."
+  ],
+  "words": [
+   [
+    "ア",
+    "ア",
+    [
+     "a",
+     "a",
+     "a",
+     "a"
+    ]
+   ],
+   [
+    "イ",
+    "イ",
+    [
+     "i",
+     "i",
+     "i",
+     "i"
+    ]
+   ],
+   [
+    "ウ",
+    "ウ",
+    [
+     "u",
+     "u",
+     "u",
+     "u"
+    ]
+   ],
+   [
+    "エ",
+    "エ",
+    [
+     "e",
+     "e",
+     "e",
+     "e"
+    ]
+   ],
+   [
+    "オ",
+    "オ",
+    [
+     "o",
+     "o",
+     "o",
+     "o"
+    ]
+   ],
+   [
+    "カ",
+    "カ",
+    [
+     "ka",
+     "ka",
+     "ka",
+     "ka"
+    ]
+   ],
+   [
+    "キ",
+    "キ",
+    [
+     "ki",
+     "ki",
+     "ki",
+     "ki"
+    ]
+   ],
+   [
+    "ク",
+    "ク",
+    [
+     "ku",
+     "ku",
+     "ku",
+     "ku"
+    ]
+   ],
+   [
+    "ケ",
+    "ケ",
+    [
+     "ke",
+     "ke",
+     "ke",
+     "ke"
+    ]
+   ],
+   [
+    "コ",
+    "コ",
+    [
+     "ko",
+     "ko",
+     "ko",
+     "ko"
+    ]
+   ],
+   [
+    "サ",
+    "サ",
+    [
+     "sa",
+     "sa",
+     "sa",
+     "sa"
+    ]
+   ],
+   [
+    "シ",
+    "シ",
+    [
+     "shi",
+     "shi",
+     "shi",
+     "shi"
+    ]
+   ],
+   [
+    "ス",
+    "ス",
+    [
+     "su",
+     "su",
+     "su",
+     "su"
+    ]
+   ],
+   [
+    "セ",
+    "セ",
+    [
+     "se",
+     "se",
+     "se",
+     "se"
+    ]
+   ],
+   [
+    "ソ",
+    "ソ",
+    [
+     "so",
+     "so",
+     "so",
+     "so"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "アイス",
+    "あいす",
+    [
+     "ice cream",
+     "आइसक्रीम",
+     "ice cream",
+     "आइसक्रीम"
+    ]
+   ],
+   [
+    "カカオ",
+    "かかお",
+    [
+     "cacao",
+     "कोको",
+     "cacao",
+     "कोको"
+    ]
+   ]
+  ],
+  "gap": [
+   "あ → ＿",
+   "ア",
+   [
+    "オ",
+    "ス",
+    "シ"
+   ],
+   [
+    "Katakana writes many borrowed words. The sounds match hiragana. あ and ア both represent a.",
+    "कई उधार के शब्द काताकाना में लिखते हैं। ध्वनियाँ हिरागाना जैसी हैं। あ और ア दोनों a हैं।",
+    "Bahut se borrowed words katakana mein hain. Sounds hiragana jaise hain. あ aur ア dono a hain.",
+    "परकीय शब्द अनेकदा काताकानात लिहितात. आवाज हिरागानासारखेच आहेत. あ व ア दोन्ही a."
+   ]
+  ],
+  "read": [
+   "イス",
+   "いす",
+   "イス → ？",
+   "いす",
+   [
+    "いし",
+    "えす",
+    "あす"
+   ],
+   [
+    "イ is い and ス is す.",
+    "イ का い, ス का す।",
+    "イ se い, ス se す.",
+    "イ म्हणजे い व ス म्हणजे す."
+   ]
+  ],
+  "kana": true
+ },
+ {
+  "id": "F-07",
+  "title": [
+   "Katakana · T to M",
+   "काताकाना · T से M",
+   "Katakana · T se M",
+   "काताकाना · T ते M"
+  ],
+  "rule": "タチツテト　ナニヌネノ　ハヒフヘホ　マミムメモ",
+  "explain": [
+   "Compare ツ (tsu) with シ (shi). The two short strokes of ツ sit side by side near the top.",
+   "ツ और シ को देखें। ツ में ऊपर दो छोटे स्ट्रोक साथ होते हैं।",
+   "ツ aur シ compare karo. ツ mein upar do chhote strokes side by side hain.",
+   "ツ आणि シ पाहा. ツ मध्ये वर दोन छोट्या रेघा शेजारी असतात."
+  ],
+  "tip": [
+   "In シ the short strokes sit on the left.",
+   "シ में छोटे स्ट्रोक बाईं तरफ़ हैं।",
+   "シ mein chhote strokes left mein hain.",
+   "シ च्या छोट्या रेघा डावीकडे आहेत."
+  ],
+  "words": [
+   [
+    "タ",
+    "タ",
+    [
+     "ta",
+     "ta",
+     "ta",
+     "ta"
+    ]
+   ],
+   [
+    "チ",
+    "チ",
+    [
+     "chi",
+     "chi",
+     "chi",
+     "chi"
+    ]
+   ],
+   [
+    "ツ",
+    "ツ",
+    [
+     "tsu",
+     "tsu",
+     "tsu",
+     "tsu"
+    ]
+   ],
+   [
+    "テ",
+    "テ",
+    [
+     "te",
+     "te",
+     "te",
+     "te"
+    ]
+   ],
+   [
+    "ト",
+    "ト",
+    [
+     "to",
+     "to",
+     "to",
+     "to"
+    ]
+   ],
+   [
+    "ナ",
+    "ナ",
+    [
+     "na",
+     "na",
+     "na",
+     "na"
+    ]
+   ],
+   [
+    "ニ",
+    "ニ",
+    [
+     "ni",
+     "ni",
+     "ni",
+     "ni"
+    ]
+   ],
+   [
+    "ヌ",
+    "ヌ",
+    [
+     "nu",
+     "nu",
+     "nu",
+     "nu"
+    ]
+   ],
+   [
+    "ネ",
+    "ネ",
+    [
+     "ne",
+     "ne",
+     "ne",
+     "ne"
+    ]
+   ],
+   [
+    "ノ",
+    "ノ",
+    [
+     "no",
+     "no",
+     "no",
+     "no"
+    ]
+   ],
+   [
+    "ハ",
+    "ハ",
+    [
+     "ha",
+     "ha",
+     "ha",
+     "ha"
+    ]
+   ],
+   [
+    "ヒ",
+    "ヒ",
+    [
+     "hi",
+     "hi",
+     "hi",
+     "hi"
+    ]
+   ],
+   [
+    "フ",
+    "フ",
+    [
+     "fu",
+     "fu",
+     "fu",
+     "fu"
+    ]
+   ],
+   [
+    "ヘ",
+    "ヘ",
+    [
+     "he",
+     "he",
+     "he",
+     "he"
+    ]
+   ],
+   [
+    "ホ",
+    "ホ",
+    [
+     "ho",
+     "ho",
+     "ho",
+     "ho"
+    ]
+   ],
+   [
+    "マ",
+    "マ",
+    [
+     "ma",
+     "ma",
+     "ma",
+     "ma"
+    ]
+   ],
+   [
+    "ミ",
+    "ミ",
+    [
+     "mi",
+     "mi",
+     "mi",
+     "mi"
+    ]
+   ],
+   [
+    "ム",
+    "ム",
+    [
+     "mu",
+     "mu",
+     "mu",
+     "mu"
+    ]
+   ],
+   [
+    "メ",
+    "メ",
+    [
+     "me",
+     "me",
+     "me",
+     "me"
+    ]
+   ],
+   [
+    "モ",
+    "モ",
+    [
+     "mo",
+     "mo",
+     "mo",
+     "mo"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "テニス",
+    "てにす",
+    [
+     "tennis",
+     "टेनिस",
+     "tennis",
+     "टेनिस"
+    ]
+   ],
+   [
+    "トマト",
+    "とまと",
+    [
+     "tomato",
+     "टमाटर",
+     "tamatar",
+     "टोमॅटो"
+    ]
+   ]
+  ],
+  "gap": [
+   "つ → ＿",
+   "ツ",
+   [
+    "シ",
+    "タ",
+    "ト"
+   ],
+   [
+    "Compare ツ (tsu) with シ (shi). The two short strokes of ツ sit side by side near the top.",
+    "ツ और シ को देखें। ツ में ऊपर दो छोटे स्ट्रोक साथ होते हैं।",
+    "ツ aur シ compare karo. ツ mein upar do chhote strokes side by side hain.",
+    "ツ आणि シ पाहा. ツ मध्ये वर दोन छोट्या रेघा शेजारी असतात."
+   ]
+  ],
+  "read": [
+   "ネクタイ",
+   "ねくたい",
+   "ネクタイ → ？",
+   "ねくたい",
+   [
+    "ねくてい",
+    "てくたい",
+    "めくたい"
+   ],
+   [
+    "Read each kana in order.",
+    "हर काना क्रम से पढ़ें।",
+    "Har kana order mein padho.",
+    "प्रत्येक काना क्रमाने वाचा."
+   ]
+  ],
+  "kana": true
+ },
+ {
+  "id": "F-08",
+  "title": [
+   "Katakana · Final rows",
+   "काताकाना · अंतिम पंक्तियाँ",
+   "Katakana · Last rows",
+   "काताकाना · शेवटच्या ओळी"
+  ],
+  "rule": "ヤユヨ　ラリルレロ　ワヲン",
+  "explain": [
+   "In ン the long stroke rises from the lower left. In ソ it comes down from the upper right.",
+   "ン का लंबा स्ट्रोक नीचे बाएँ से ऊपर जाता है। ソ का ऊपर दाएँ से नीचे आता है।",
+   "ン ka long stroke bottom left se upar jaata hai. ソ ka top right se neeche aata hai.",
+   "ン ची मोठी रेघ डावीकडून वर जाते. ソ ची उजवीकडून खाली येते."
+  ],
+  "tip": [
+   "Keep one beat for ン even at the end.",
+   "अंत में भी ン को एक ताल दें।",
+   "End mein bhi ン ko ek beat do.",
+   "शेवटी सुद्धा ン साठी एक ठेका ठेवा."
+  ],
+  "words": [
+   [
+    "ヤ",
+    "ヤ",
+    [
+     "ya",
+     "ya",
+     "ya",
+     "ya"
+    ]
+   ],
+   [
+    "ユ",
+    "ユ",
+    [
+     "yu",
+     "yu",
+     "yu",
+     "yu"
+    ]
+   ],
+   [
+    "ヨ",
+    "ヨ",
+    [
+     "yo",
+     "yo",
+     "yo",
+     "yo"
+    ]
+   ],
+   [
+    "ラ",
+    "ラ",
+    [
+     "ra",
+     "ra",
+     "ra",
+     "ra"
+    ]
+   ],
+   [
+    "リ",
+    "リ",
+    [
+     "ri",
+     "ri",
+     "ri",
+     "ri"
+    ]
+   ],
+   [
+    "ル",
+    "ル",
+    [
+     "ru",
+     "ru",
+     "ru",
+     "ru"
+    ]
+   ],
+   [
+    "レ",
+    "レ",
+    [
+     "re",
+     "re",
+     "re",
+     "re"
+    ]
+   ],
+   [
+    "ロ",
+    "ロ",
+    [
+     "ro",
+     "ro",
+     "ro",
+     "ro"
+    ]
+   ],
+   [
+    "ワ",
+    "ワ",
+    [
+     "wa",
+     "wa",
+     "wa",
+     "wa"
+    ]
+   ],
+   [
+    "ヲ",
+    "ヲ",
+    [
+     "wo",
+     "wo",
+     "wo",
+     "wo"
+    ]
+   ],
+   [
+    "ン",
+    "ン",
+    [
+     "n",
+     "n",
+     "n",
+     "n"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "ワイン",
+    "わいん",
+    [
+     "wine",
+     "वाइन",
+     "wine",
+     "वाइन"
+    ]
+   ],
+   [
+    "レモン",
+    "れもん",
+    [
+     "lemon",
+     "नींबू",
+     "nimbu",
+     "लिंबू"
+    ]
+   ]
+  ],
+  "gap": [
+   "ん → ＿",
+   "ン",
+   [
+    "ソ",
+    "ツ",
+    "ノ"
+   ],
+   [
+    "In ン the long stroke rises from the lower left. In ソ it comes down from the upper right.",
+    "ン का लंबा स्ट्रोक नीचे बाएँ से ऊपर जाता है। ソ का ऊपर दाएँ से नीचे आता है।",
+    "ン ka long stroke bottom left se upar jaata hai. ソ ka top right se neeche aata hai.",
+    "ン ची मोठी रेघ डावीकडून वर जाते. ソ ची उजवीकडून खाली येते."
+   ]
+  ],
+  "read": [
+   "ホテル",
+   "ほてる",
+   "ホテル → ？",
+   "ほてる",
+   [
+    "はてる",
+    "ほてろ",
+    "ほとる"
+   ],
+   [
+    "ホ is ho, テ is te, ル is ru.",
+    "ホ हो, テ ते, ル रु।",
+    "ホ ho, テ te, ル ru.",
+    "ホ हो, テ ते, ル रु."
+   ]
+  ],
+  "kana": true
+ },
+ {
+  "id": "F-09",
+  "title": [
+   "Dakuten and handakuten",
+   "दाकुतेन और हान्दाकुतेन",
+   "Dakuten aur handakuten",
+   "दाकुतेन व हान्दाकुतेन"
+  ],
+  "rule": "か→が　さ→ざ　た→だ　は→ば／ぱ",
+  "explain": [
+   "Two marks add voicing. A circle on the H row gives P. じ and ぢ usually sound alike, as do ず and づ.",
+   "दो निशान ध्वनि को सघोष बनाते हैं। H पर गोला लगाने से P बनता है। じ और ぢ, ず और づ के उच्चारण प्रायः समान हैं।",
+   "Do marks sound ko voiced karte hain. H par circle lagao toh P. じ aur ぢ, ず aur づ usually same sunai dete hain.",
+   "दोन खुणांनी सघोष आवाज होतो. H ला वर्तुळ दिल्यास P होतो. じ व ぢ, ず व づ यांचे उच्चार सहसा सारखे असतात."
+  ],
+  "tip": [
+   "Learn the spelling of each word even when sounds coincide.",
+   "स्वर मिलते हों तब भी वर्तनी याद रखें।",
+   "Sound same ho tab bhi spelling yaad rakho.",
+   "उच्चार सारखे असले तरी शब्दाचे लेखन लक्षात ठेवा."
+  ],
+  "words": [
+   [
+    "が",
+    "が",
+    [
+     "ga",
+     "ga",
+     "ga",
+     "ga"
+    ]
+   ],
+   [
+    "ぎ",
+    "ぎ",
+    [
+     "gi",
+     "gi",
+     "gi",
+     "gi"
+    ]
+   ],
+   [
+    "ぐ",
+    "ぐ",
+    [
+     "gu",
+     "gu",
+     "gu",
+     "gu"
+    ]
+   ],
+   [
+    "げ",
+    "げ",
+    [
+     "ge",
+     "ge",
+     "ge",
+     "ge"
+    ]
+   ],
+   [
+    "ご",
+    "ご",
+    [
+     "go",
+     "go",
+     "go",
+     "go"
+    ]
+   ],
+   [
+    "ざ",
+    "ざ",
+    [
+     "za",
+     "za",
+     "za",
+     "za"
+    ]
+   ],
+   [
+    "じ",
+    "じ",
+    [
+     "ji",
+     "ji",
+     "ji",
+     "ji"
+    ]
+   ],
+   [
+    "ず",
+    "ず",
+    [
+     "zu",
+     "zu",
+     "zu",
+     "zu"
+    ]
+   ],
+   [
+    "ぜ",
+    "ぜ",
+    [
+     "ze",
+     "ze",
+     "ze",
+     "ze"
+    ]
+   ],
+   [
+    "ぞ",
+    "ぞ",
+    [
+     "zo",
+     "zo",
+     "zo",
+     "zo"
+    ]
+   ],
+   [
+    "ガ",
+    "ガ",
+    [
+     "ga",
+     "ga",
+     "ga",
+     "ga"
+    ]
+   ],
+   [
+    "ギ",
+    "ギ",
+    [
+     "gi",
+     "gi",
+     "gi",
+     "gi"
+    ]
+   ],
+   [
+    "グ",
+    "グ",
+    [
+     "gu",
+     "gu",
+     "gu",
+     "gu"
+    ]
+   ],
+   [
+    "ゲ",
+    "ゲ",
+    [
+     "ge",
+     "ge",
+     "ge",
+     "ge"
+    ]
+   ],
+   [
+    "ゴ",
+    "ゴ",
+    [
+     "go",
+     "go",
+     "go",
+     "go"
+    ]
+   ],
+   [
+    "ザ",
+    "ザ",
+    [
+     "za",
+     "za",
+     "za",
+     "za"
+    ]
+   ],
+   [
+    "ジ",
+    "ジ",
+    [
+     "ji",
+     "ji",
+     "ji",
+     "ji"
+    ]
+   ],
+   [
+    "ズ",
+    "ズ",
+    [
+     "zu",
+     "zu",
+     "zu",
+     "zu"
+    ]
+   ],
+   [
+    "ゼ",
+    "ゼ",
+    [
+     "ze",
+     "ze",
+     "ze",
+     "ze"
+    ]
+   ],
+   [
+    "ゾ",
+    "ゾ",
+    [
+     "zo",
+     "zo",
+     "zo",
+     "zo"
+    ]
+   ],
+   [
+    "だ",
+    "だ",
+    [
+     "da",
+     "da",
+     "da",
+     "da"
+    ]
+   ],
+   [
+    "ぢ",
+    "ぢ",
+    [
+     "ji",
+     "ji",
+     "ji",
+     "ji"
+    ]
+   ],
+   [
+    "づ",
+    "づ",
+    [
+     "zu",
+     "zu",
+     "zu",
+     "zu"
+    ]
+   ],
+   [
+    "で",
+    "で",
+    [
+     "de",
+     "de",
+     "de",
+     "de"
+    ]
+   ],
+   [
+    "ど",
+    "ど",
+    [
+     "do",
+     "do",
+     "do",
+     "do"
+    ]
+   ],
+   [
+    "ば",
+    "ば",
+    [
+     "ba",
+     "ba",
+     "ba",
+     "ba"
+    ]
+   ],
+   [
+    "び",
+    "び",
+    [
+     "bi",
+     "bi",
+     "bi",
+     "bi"
+    ]
+   ],
+   [
+    "ぶ",
+    "ぶ",
+    [
+     "bu",
+     "bu",
+     "bu",
+     "bu"
+    ]
+   ],
+   [
+    "べ",
+    "べ",
+    [
+     "be",
+     "be",
+     "be",
+     "be"
+    ]
+   ],
+   [
+    "ぼ",
+    "ぼ",
+    [
+     "bo",
+     "bo",
+     "bo",
+     "bo"
+    ]
+   ],
+   [
+    "ぱ",
+    "ぱ",
+    [
+     "pa",
+     "pa",
+     "pa",
+     "pa"
+    ]
+   ],
+   [
+    "ぴ",
+    "ぴ",
+    [
+     "pi",
+     "pi",
+     "pi",
+     "pi"
+    ]
+   ],
+   [
+    "ぷ",
+    "ぷ",
+    [
+     "pu",
+     "pu",
+     "pu",
+     "pu"
+    ]
+   ],
+   [
+    "ぺ",
+    "ぺ",
+    [
+     "pe",
+     "pe",
+     "pe",
+     "pe"
+    ]
+   ],
+   [
+    "ぽ",
+    "ぽ",
+    [
+     "po",
+     "po",
+     "po",
+     "po"
+    ]
+   ],
+   [
+    "ダ",
+    "ダ",
+    [
+     "da",
+     "da",
+     "da",
+     "da"
+    ]
+   ],
+   [
+    "ヂ",
+    "ヂ",
+    [
+     "ji",
+     "ji",
+     "ji",
+     "ji"
+    ]
+   ],
+   [
+    "ヅ",
+    "ヅ",
+    [
+     "zu",
+     "zu",
+     "zu",
+     "zu"
+    ]
+   ],
+   [
+    "デ",
+    "デ",
+    [
+     "de",
+     "de",
+     "de",
+     "de"
+    ]
+   ],
+   [
+    "ド",
+    "ド",
+    [
+     "do",
+     "do",
+     "do",
+     "do"
+    ]
+   ],
+   [
+    "バ",
+    "バ",
+    [
+     "ba",
+     "ba",
+     "ba",
+     "ba"
+    ]
+   ],
+   [
+    "ビ",
+    "ビ",
+    [
+     "bi",
+     "bi",
+     "bi",
+     "bi"
+    ]
+   ],
+   [
+    "ブ",
+    "ブ",
+    [
+     "bu",
+     "bu",
+     "bu",
+     "bu"
+    ]
+   ],
+   [
+    "ベ",
+    "ベ",
+    [
+     "be",
+     "be",
+     "be",
+     "be"
+    ]
+   ],
+   [
+    "ボ",
+    "ボ",
+    [
+     "bo",
+     "bo",
+     "bo",
+     "bo"
+    ]
+   ],
+   [
+    "パ",
+    "パ",
+    [
+     "pa",
+     "pa",
+     "pa",
+     "pa"
+    ]
+   ],
+   [
+    "ピ",
+    "ピ",
+    [
+     "pi",
+     "pi",
+     "pi",
+     "pi"
+    ]
+   ],
+   [
+    "プ",
+    "プ",
+    [
+     "pu",
+     "pu",
+     "pu",
+     "pu"
+    ]
+   ],
+   [
+    "ペ",
+    "ペ",
+    [
+     "pe",
+     "pe",
+     "pe",
+     "pe"
+    ]
+   ],
+   [
+    "ポ",
+    "ポ",
+    [
+     "po",
+     "po",
+     "po",
+     "po"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "かぎ",
+    "かぎ",
+    [
+     "key",
+     "चाबी",
+     "chaabi",
+     "किल्ली"
+    ]
+   ],
+   [
+    "パン",
+    "ぱん",
+    [
+     "bread",
+     "ब्रेड",
+     "bread",
+     "पाव"
+    ]
+   ]
+  ],
+  "gap": [
+   "は ＋ ゜→ ＿",
+   "ぱ",
+   [
+    "ば",
+    "ほ",
+    "ふ"
+   ],
+   [
+    "Two marks add voicing. A circle on the H row gives P. じ and ぢ usually sound alike, as do ず and づ.",
+    "दो निशान ध्वनि को सघोष बनाते हैं। H पर गोला लगाने से P बनता है। じ और ぢ, ず और づ के उच्चारण प्रायः समान हैं।",
+    "Do marks sound ko voiced karte hain. H par circle lagao toh P. じ aur ぢ, ず aur づ usually same sunai dete hain.",
+    "दोन खुणांनी सघोष आवाज होतो. H ला वर्तुळ दिल्यास P होतो. じ व ぢ, ず व づ यांचे उच्चार सहसा सारखे असतात."
+   ]
+  ],
+  "read": [
+   "かぜ",
+   "かぜ",
+   "かぜ → ？",
+   "ka-ze",
+   [
+    "ka-se",
+    "ga-ze",
+    "ga-se"
+   ],
+   [
+    "Only ぜ carries dakuten.",
+    "केवल ぜ पर दाकुतेन है।",
+    "Sirf ぜ par dakuten hai.",
+    "फक्त ぜ वर दाकुतेन आहे."
+   ]
+  ],
+  "kana": true
+ },
+ {
+  "id": "F-10",
+  "title": [
+   "Contracted sounds",
+   "संयुक्त ध्वनियाँ",
+   "Combined sounds",
+   "जोडध्वनी"
+  ],
+  "rule": "き ＋ ゃ → きゃ",
+  "explain": [
+   "Combine an i-row kana with small ゃ, ゅ or ょ to make one beat.",
+   "इ वाले काना के साथ छोटा ゃ, ゅ या ょ जोड़कर एक ताल में बोलें।",
+   "I-row kana ke saath small ゃ, ゅ ya ょ ek beat banata hai.",
+   "इ स्वराच्या कानाला छोटा ゃ, ゅ किंवा ょ जोडून एकाच ठेक्यात म्हणा."
+  ],
+  "tip": [
+   "きや has two beats. きゃ has one.",
+   "きや में दो ताल हैं, きゃ में एक।",
+   "きや mein do beats, きゃ mein ek.",
+   "きや साठी दोन ठेके, きゃ साठी एक."
+  ],
+  "words": [
+   [
+    "きゃ",
+    "きゃ",
+    [
+     "kya",
+     "kya",
+     "kya",
+     "kya"
+    ]
+   ],
+   [
+    "きゅ",
+    "きゅ",
+    [
+     "kyu",
+     "kyu",
+     "kyu",
+     "kyu"
+    ]
+   ],
+   [
+    "きょ",
+    "きょ",
+    [
+     "kyo",
+     "kyo",
+     "kyo",
+     "kyo"
+    ]
+   ],
+   [
+    "しゃ",
+    "しゃ",
+    [
+     "sha",
+     "sha",
+     "sha",
+     "sha"
+    ]
+   ],
+   [
+    "しゅ",
+    "しゅ",
+    [
+     "shu",
+     "shu",
+     "shu",
+     "shu"
+    ]
+   ],
+   [
+    "しょ",
+    "しょ",
+    [
+     "sho",
+     "sho",
+     "sho",
+     "sho"
+    ]
+   ],
+   [
+    "ちゃ",
+    "ちゃ",
+    [
+     "cha",
+     "cha",
+     "cha",
+     "cha"
+    ]
+   ],
+   [
+    "ちゅ",
+    "ちゅ",
+    [
+     "chu",
+     "chu",
+     "chu",
+     "chu"
+    ]
+   ],
+   [
+    "ちょ",
+    "ちょ",
+    [
+     "cho",
+     "cho",
+     "cho",
+     "cho"
+    ]
+   ],
+   [
+    "にゃ",
+    "にゃ",
+    [
+     "nya",
+     "nya",
+     "nya",
+     "nya"
+    ]
+   ],
+   [
+    "にゅ",
+    "にゅ",
+    [
+     "nyu",
+     "nyu",
+     "nyu",
+     "nyu"
+    ]
+   ],
+   [
+    "にょ",
+    "にょ",
+    [
+     "nyo",
+     "nyo",
+     "nyo",
+     "nyo"
+    ]
+   ],
+   [
+    "ひゃ",
+    "ひゃ",
+    [
+     "hya",
+     "hya",
+     "hya",
+     "hya"
+    ]
+   ],
+   [
+    "ひゅ",
+    "ひゅ",
+    [
+     "hyu",
+     "hyu",
+     "hyu",
+     "hyu"
+    ]
+   ],
+   [
+    "ひょ",
+    "ひょ",
+    [
+     "hyo",
+     "hyo",
+     "hyo",
+     "hyo"
+    ]
+   ],
+   [
+    "みゃ",
+    "みゃ",
+    [
+     "mya",
+     "mya",
+     "mya",
+     "mya"
+    ]
+   ],
+   [
+    "みゅ",
+    "みゅ",
+    [
+     "myu",
+     "myu",
+     "myu",
+     "myu"
+    ]
+   ],
+   [
+    "みょ",
+    "みょ",
+    [
+     "myo",
+     "myo",
+     "myo",
+     "myo"
+    ]
+   ],
+   [
+    "りゃ",
+    "りゃ",
+    [
+     "rya",
+     "rya",
+     "rya",
+     "rya"
+    ]
+   ],
+   [
+    "りゅ",
+    "りゅ",
+    [
+     "ryu",
+     "ryu",
+     "ryu",
+     "ryu"
+    ]
+   ],
+   [
+    "りょ",
+    "りょ",
+    [
+     "ryo",
+     "ryo",
+     "ryo",
+     "ryo"
+    ]
+   ],
+   [
+    "キャ",
+    "キャ",
+    [
+     "kya",
+     "kya",
+     "kya",
+     "kya"
+    ]
+   ],
+   [
+    "キュ",
+    "キュ",
+    [
+     "kyu",
+     "kyu",
+     "kyu",
+     "kyu"
+    ]
+   ],
+   [
+    "キョ",
+    "キョ",
+    [
+     "kyo",
+     "kyo",
+     "kyo",
+     "kyo"
+    ]
+   ],
+   [
+    "シャ",
+    "シャ",
+    [
+     "sha",
+     "sha",
+     "sha",
+     "sha"
+    ]
+   ],
+   [
+    "シュ",
+    "シュ",
+    [
+     "shu",
+     "shu",
+     "shu",
+     "shu"
+    ]
+   ],
+   [
+    "ショ",
+    "ショ",
+    [
+     "sho",
+     "sho",
+     "sho",
+     "sho"
+    ]
+   ],
+   [
+    "チャ",
+    "チャ",
+    [
+     "cha",
+     "cha",
+     "cha",
+     "cha"
+    ]
+   ],
+   [
+    "チュ",
+    "チュ",
+    [
+     "chu",
+     "chu",
+     "chu",
+     "chu"
+    ]
+   ],
+   [
+    "チョ",
+    "チョ",
+    [
+     "cho",
+     "cho",
+     "cho",
+     "cho"
+    ]
+   ],
+   [
+    "ニャ",
+    "ニャ",
+    [
+     "nya",
+     "nya",
+     "nya",
+     "nya"
+    ]
+   ],
+   [
+    "ニュ",
+    "ニュ",
+    [
+     "nyu",
+     "nyu",
+     "nyu",
+     "nyu"
+    ]
+   ],
+   [
+    "ニョ",
+    "ニョ",
+    [
+     "nyo",
+     "nyo",
+     "nyo",
+     "nyo"
+    ]
+   ],
+   [
+    "ヒャ",
+    "ヒャ",
+    [
+     "hya",
+     "hya",
+     "hya",
+     "hya"
+    ]
+   ],
+   [
+    "ヒュ",
+    "ヒュ",
+    [
+     "hyu",
+     "hyu",
+     "hyu",
+     "hyu"
+    ]
+   ],
+   [
+    "ヒョ",
+    "ヒョ",
+    [
+     "hyo",
+     "hyo",
+     "hyo",
+     "hyo"
+    ]
+   ],
+   [
+    "ミャ",
+    "ミャ",
+    [
+     "mya",
+     "mya",
+     "mya",
+     "mya"
+    ]
+   ],
+   [
+    "ミュ",
+    "ミュ",
+    [
+     "myu",
+     "myu",
+     "myu",
+     "myu"
+    ]
+   ],
+   [
+    "ミョ",
+    "ミョ",
+    [
+     "myo",
+     "myo",
+     "myo",
+     "myo"
+    ]
+   ],
+   [
+    "リャ",
+    "リャ",
+    [
+     "rya",
+     "rya",
+     "rya",
+     "rya"
+    ]
+   ],
+   [
+    "リュ",
+    "リュ",
+    [
+     "ryu",
+     "ryu",
+     "ryu",
+     "ryu"
+    ]
+   ],
+   [
+    "リョ",
+    "リョ",
+    [
+     "ryo",
+     "ryo",
+     "ryo",
+     "ryo"
+    ]
+   ],
+   [
+    "ぎゃ",
+    "ぎゃ",
+    [
+     "gya",
+     "gya",
+     "gya",
+     "gya"
+    ]
+   ],
+   [
+    "ぎゅ",
+    "ぎゅ",
+    [
+     "gyu",
+     "gyu",
+     "gyu",
+     "gyu"
+    ]
+   ],
+   [
+    "ぎょ",
+    "ぎょ",
+    [
+     "gyo",
+     "gyo",
+     "gyo",
+     "gyo"
+    ]
+   ],
+   [
+    "じゃ",
+    "じゃ",
+    [
+     "ja",
+     "ja",
+     "ja",
+     "ja"
+    ]
+   ],
+   [
+    "じゅ",
+    "じゅ",
+    [
+     "ju",
+     "ju",
+     "ju",
+     "ju"
+    ]
+   ],
+   [
+    "じょ",
+    "じょ",
+    [
+     "jo",
+     "jo",
+     "jo",
+     "jo"
+    ]
+   ],
+   [
+    "びゃ",
+    "びゃ",
+    [
+     "bya",
+     "bya",
+     "bya",
+     "bya"
+    ]
+   ],
+   [
+    "びゅ",
+    "びゅ",
+    [
+     "byu",
+     "byu",
+     "byu",
+     "byu"
+    ]
+   ],
+   [
+    "びょ",
+    "びょ",
+    [
+     "byo",
+     "byo",
+     "byo",
+     "byo"
+    ]
+   ],
+   [
+    "ぴゃ",
+    "ぴゃ",
+    [
+     "pya",
+     "pya",
+     "pya",
+     "pya"
+    ]
+   ],
+   [
+    "ぴゅ",
+    "ぴゅ",
+    [
+     "pyu",
+     "pyu",
+     "pyu",
+     "pyu"
+    ]
+   ],
+   [
+    "ぴょ",
+    "ぴょ",
+    [
+     "pyo",
+     "pyo",
+     "pyo",
+     "pyo"
+    ]
+   ],
+   [
+    "ギャ",
+    "ギャ",
+    [
+     "gya",
+     "gya",
+     "gya",
+     "gya"
+    ]
+   ],
+   [
+    "ギュ",
+    "ギュ",
+    [
+     "gyu",
+     "gyu",
+     "gyu",
+     "gyu"
+    ]
+   ],
+   [
+    "ギョ",
+    "ギョ",
+    [
+     "gyo",
+     "gyo",
+     "gyo",
+     "gyo"
+    ]
+   ],
+   [
+    "ジャ",
+    "ジャ",
+    [
+     "ja",
+     "ja",
+     "ja",
+     "ja"
+    ]
+   ],
+   [
+    "ジュ",
+    "ジュ",
+    [
+     "ju",
+     "ju",
+     "ju",
+     "ju"
+    ]
+   ],
+   [
+    "ジョ",
+    "ジョ",
+    [
+     "jo",
+     "jo",
+     "jo",
+     "jo"
+    ]
+   ],
+   [
+    "ビャ",
+    "ビャ",
+    [
+     "bya",
+     "bya",
+     "bya",
+     "bya"
+    ]
+   ],
+   [
+    "ビュ",
+    "ビュ",
+    [
+     "byu",
+     "byu",
+     "byu",
+     "byu"
+    ]
+   ],
+   [
+    "ビョ",
+    "ビョ",
+    [
+     "byo",
+     "byo",
+     "byo",
+     "byo"
+    ]
+   ],
+   [
+    "ピャ",
+    "ピャ",
+    [
+     "pya",
+     "pya",
+     "pya",
+     "pya"
+    ]
+   ],
+   [
+    "ピュ",
+    "ピュ",
+    [
+     "pyu",
+     "pyu",
+     "pyu",
+     "pyu"
+    ]
+   ],
+   [
+    "ピョ",
+    "ピョ",
+    [
+     "pyo",
+     "pyo",
+     "pyo",
+     "pyo"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "しゃしん",
+    "しゃしん",
+    [
+     "photo",
+     "तस्वीर",
+     "photo",
+     "फोटो"
+    ]
+   ],
+   [
+    "おちゃ",
+    "おちゃ",
+    [
+     "tea",
+     "चाय",
+     "chai",
+     "चहा"
+    ]
+   ]
+  ],
+  "gap": [
+   "き ＋ ゅ → ＿",
+   "きゅ",
+   [
+    "きゆ",
+    "きょ",
+    "しゅ"
+   ],
+   [
+    "Combine an i-row kana with small ゃ, ゅ or ょ to make one beat.",
+    "इ वाले काना के साथ छोटा ゃ, ゅ या ょ जोड़कर एक ताल में बोलें।",
+    "I-row kana ke saath small ゃ, ゅ ya ょ ek beat banata hai.",
+    "इ स्वराच्या कानाला छोटा ゃ, ゅ किंवा ょ जोडून एकाच ठेक्यात म्हणा."
+   ]
+  ],
+  "read": [
+   "ちょきん",
+   "ちょきん",
+   "ちょきん → ？",
+   "cho-ki-n",
+   [
+    "chi-yo-ki-n",
+    "cha-ki-n",
+    "sho-ki-n"
+   ],
+   [
+    "Small ょ joins ち.",
+    "छोटा ょ, ち से जुड़ता है।",
+    "Small ょ, ち se judta hai.",
+    "छोटा ょ हा ち ला जोडला आहे."
+   ]
+  ],
+  "kana": true
+ },
+ {
+  "id": "F-11",
+  "title": [
+   "Length and pauses",
+   "लंबी ध्वनि और विराम",
+   "Long vowels aur pause",
+   "दीर्घ स्वर व विराम"
+  ],
+  "rule": "おばさん ≠ おばあさん　・　きて ≠ きって",
+  "explain": [
+   "Give a long vowel two beats. In katakana, ー extends the vowel. Small っ holds back the next consonant for one beat.",
+   "लंबे स्वर को दो ताल दें। काताकाना में ー स्वर बढ़ाता है। छोटा っ अगले व्यंजन से पहले एक ताल रोकता है।",
+   "Long vowel ko do beats do. Katakana mein ー vowel ko kheenchta hai. Small っ par agle consonant se pehle ek beat ruko.",
+   "दीर्घ स्वर दोन ठेके बोला. काताकानात ー स्वर वाढवतो. छोट्या っ मुळे पुढच्या व्यंजनाआधी एक ठेका थांबा."
+  ],
+  "tip": [
+   "おう often sounds like a long o. Keep the written う.",
+   "おう का उच्चारण अक्सर लंबा ओ है। लिखते समय う रखें।",
+   "おう aksar long o hai. Likhte waqt う rakho.",
+   "おう बहुतेकदा दीर्घ ओ आहे. लिहिताना う ठेवा."
+  ],
+  "words": [
+   [
+    "おばさん",
+    "おばさん",
+    [
+     "aunt",
+     "मौसी या बुआ",
+     "aunty",
+     "मावशी किंवा आत्या"
+    ]
+   ],
+   [
+    "おばあさん",
+    "おばあさん",
+    [
+     "grandmother",
+     "दादी या नानी",
+     "daadi ya naani",
+     "आजी"
+    ]
+   ],
+   [
+    "きって",
+    "きって",
+    [
+     "postage stamp",
+     "डाक टिकट",
+     "daak ticket",
+     "टपाल तिकीट"
+    ]
+   ],
+   [
+    "ケーキ",
+    "けーき",
+    [
+     "cake",
+     "केक",
+     "cake",
+     "केक"
+    ]
+   ],
+   [
+    "がっこう",
+    "がっこう",
+    [
+     "school",
+     "स्कूल",
+     "school",
+     "शाळा"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "コーヒー",
+    "こーひー",
+    [
+     "coffee",
+     "कॉफ़ी",
+     "coffee",
+     "कॉफी"
+    ]
+   ],
+   [
+    "きって",
+    "きって",
+    [
+     "postage stamp",
+     "डाक टिकट",
+     "daak ticket",
+     "टपाल तिकीट"
+    ]
+   ]
+  ],
+  "gap": [
+   "ki-t-te → き＿て",
+   "っ",
+   [
+    "つ",
+    "い",
+    "ー"
+   ],
+   [
+    "Give a long vowel two beats. In katakana, ー extends the vowel. Small っ holds back the next consonant for one beat.",
+    "लंबे स्वर को दो ताल दें। काताकाना में ー स्वर बढ़ाता है। छोटा っ अगले व्यंजन से पहले एक ताल रोकता है।",
+    "Long vowel ko do beats do. Katakana mein ー vowel ko kheenchta hai. Small っ par agle consonant se pehle ek beat ruko.",
+    "दीर्घ स्वर दोन ठेके बोला. काताकानात ー स्वर वाढवतो. छोट्या っ मुळे पुढच्या व्यंजनाआधी एक ठेका थांबा."
+   ]
+  ],
+  "read": [
+   "がっこう",
+   "がっこう",
+   "がっこう → ？",
+   "ga-k-ko-u",
+   [
+    "ga-ko-u",
+    "ga-tsu-ko-u",
+    "ka-k-ko-u"
+   ],
+   [
+    "Count four beats including っ and う.",
+    "っ और う मिलाकर चार ताल हैं।",
+    "っ aur う ke saath chaar beats hain.",
+    "っ व う धरून चार ठेके होतात."
+   ]
+  ],
+  "kana": false
+ },
+ {
+  "id": "F-12",
+  "title": [
+   "Saying hello",
+   "अभिवादन",
+   "Greetings",
+   "अभिवादन"
+  ],
+  "rule": "おはよう ＋ ございます",
+  "explain": [
+   "Use おはようございます in the morning. Drop ございます with close friends. Use こんにちは during the day and こんばんは in the evening.",
+   "सुबह おはようございます बोलें। मित्रों में ございます हटा सकते हैं। दिन में こんにちは और शाम को こんばんは कहें।",
+   "Subah おはようございます bolo. Friends mein ございます hata sakte ho. Din mein こんにちは aur shaam ko こんばんは bolo.",
+   "सकाळी おはようございます म्हणा. मित्रांसोबत ございます वगळता येते. दिवसा こんにちは व संध्याकाळी こんばんは म्हणा."
+  ],
+  "tip": [
+   "The final は in both later greetings sounds like wa.",
+   "दोनों बाद वाले अभिवादनों में आखिरी は वा है।",
+   "Dono later greetings ka last は wa hai.",
+   "शेवटच्या दोन्ही अभिवादनांतील शेवटचा は वा आहे."
+  ],
+  "words": [
+   [
+    "おはよう",
+    "おはよう",
+    [
+     "good morning (casual)",
+     "सुप्रभात (अनौपचारिक)",
+     "good morning (casual)",
+     "सुप्रभात (अनौपचारिक)"
+    ]
+   ],
+   [
+    "こんにちは",
+    "こんにちは",
+    [
+     "hello",
+     "नमस्ते",
+     "namaste",
+     "नमस्कार"
+    ]
+   ],
+   [
+    "こんばんは",
+    "こんばんは",
+    [
+     "good evening",
+     "शुभ संध्या",
+     "good evening",
+     "शुभ संध्याकाळ"
+    ]
+   ],
+   [
+    "ありがとう",
+    "ありがとう",
+    [
+     "thanks",
+     "धन्यवाद",
+     "shukriya",
+     "धन्यवाद"
+    ]
+   ],
+   [
+    "すみません",
+    "すみません",
+    [
+     "excuse me",
+     "सुनिए",
+     "suniye",
+     "माफ करा"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "おはようございます。",
+    "おはようございます。",
+    [
+     "Good morning.",
+     "सुप्रभात।",
+     "Good morning.",
+     "सुप्रभात."
+    ]
+   ],
+   [
+    "ありがとうございます。",
+    "ありがとうございます。",
+    [
+     "Thank you very much.",
+     "बहुत धन्यवाद।",
+     "Bahut shukriya.",
+     "खूप धन्यवाद."
+    ]
+   ]
+  ],
+  "gap": [
+   "おはよう＿＿。",
+   "ございます",
+   [
+    "は",
+    "を",
+    "さん"
+   ],
+   [
+    "Use おはようございます in the morning. Drop ございます with close friends. Use こんにちは during the day and こんばんは in the evening.",
+    "सुबह おはようございます बोलें। मित्रों में ございます हटा सकते हैं। दिन में こんにちは और शाम को こんばんは कहें।",
+    "Subah おはようございます bolo. Friends mein ございます hata sakte ho. Din mein こんにちは aur shaam ko こんばんは bolo.",
+    "सकाळी おはようございます म्हणा. मित्रांसोबत ございます वगळता येते. दिवसा こんにちは व संध्याकाळी こんばんは म्हणा."
+   ]
+  ],
+  "read": [
+   "A「こんばんは。」B「こんばんは。」",
+   "こんばんは。こんばんは。",
+   "こんばんは → ？",
+   "konbanwa",
+   [
+    "konnichiwa",
+    "ohayō",
+    "arigatō"
+   ],
+   [
+    "The evening greeting ends in wa.",
+    "शाम के अभिवादन का अंत वा है।",
+    "Evening greeting ka end wa hai.",
+    "संध्याकाळचे अभिवादन वा ने संपते."
+   ]
+  ],
+  "kana": false
+ },
+ {
+  "id": "F-13",
+  "title": [
+   "Introduce yourself",
+   "अपना परिचय",
+   "Apna introduction",
+   "स्वतःची ओळख"
+  ],
+  "rule": "A は B です。",
+  "explain": [
+   "Name the topic, add は (wa), then a noun and polite です. Use か at the end to ask a question.",
+   "पहले विषय, फिर は (वा), संज्ञा और विनम्र です लगाएँ। प्रश्न के लिए अंत में か जोड़ें।",
+   "Pehle topic, phir は (wa), noun aur polite です lagao. Sawaal ke liye end mein か lagao.",
+   "विषयानंतर は (वा), मग नाम व नम्र です लावा. प्रश्नासाठी शेवटी か जोडा."
+  ],
+  "tip": [
+   "Use さん with someone else’s name. Leave it off your own.",
+   "दूसरों के नाम के साथ さん लगाएँ, अपने नाम के साथ नहीं।",
+   "Doosron ke naam par さん lagao. Apne naam par nahi.",
+   "इतरांच्या नावाला さん जोडा. स्वतःच्या नावाला नको."
+  ],
+  "words": [
+   [
+    "わたし",
+    "わたし",
+    [
+     "I",
+     "मैं",
+     "main",
+     "मी"
+    ]
+   ],
+   [
+    "がくせい",
+    "がくせい",
+    [
+     "student",
+     "विद्यार्थी",
+     "student",
+     "विद्यार्थी"
+    ]
+   ],
+   [
+    "せんせい",
+    "せんせい",
+    [
+     "teacher",
+     "शिक्षक",
+     "teacher",
+     "शिक्षक"
+    ]
+   ],
+   [
+    "はい",
+    "はい",
+    [
+     "yes",
+     "हाँ",
+     "haan",
+     "हो"
+    ]
+   ],
+   [
+    "いいえ",
+    "いいえ",
+    [
+     "no",
+     "नहीं",
+     "nahi",
+     "नाही"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "わたしはサイナートです。",
+    "わたしはさいなーとです。",
+    [
+     "I am Sainath.",
+     "मैं साईनाथ हूँ।",
+     "Main Sainath hoon.",
+     "मी साईनाथ आहे."
+    ]
+   ],
+   [
+    "がくせいですか。",
+    "がくせいですか。",
+    [
+     "Are you a student?",
+     "क्या आप विद्यार्थी हैं?",
+     "Kya aap student ho?",
+     "तुम्ही विद्यार्थी आहात का?"
+    ]
+   ]
+  ],
+  "gap": [
+   "わたし＿がくせいです。",
+   "は",
+   [
+    "を",
+    "で",
+    "へ"
+   ],
+   [
+    "Name the topic, add は (wa), then a noun and polite です. Use か at the end to ask a question.",
+    "पहले विषय, फिर は (वा), संज्ञा और विनम्र です लगाएँ। प्रश्न के लिए अंत में か जोड़ें।",
+    "Pehle topic, phir は (wa), noun aur polite です lagao. Sawaal ke liye end mein か lagao.",
+    "विषयानंतर は (वा), मग नाम व नम्र です लावा. प्रश्नासाठी शेवटी か जोडा."
+   ]
+  ],
+  "read": [
+   "わたしはミナです。がくせいです。",
+   "わたしはみなです。がくせいです。",
+   "ミナさんは？",
+   "がくせい",
+   [
+    "せんせい",
+    "サイナート",
+    "いいえ"
+   ],
+   [
+    "The second sentence describes Mina.",
+    "दूसरा वाक्य मीना के बारे में है।",
+    "Doosri line Mina ke baare mein hai.",
+    "दुसरे वाक्य मिनाविषयी आहे."
+   ]
+  ],
+  "kana": false
+ },
+ {
+  "id": "F-14",
+  "title": [
+   "Numbers to 99",
+   "९९ तक संख्याएँ",
+   "99 tak numbers",
+   "९९ पर्यंत संख्या"
+  ],
+  "rule": "23 = 二十 ＋ 三",
+  "explain": [
+   "Put the tens digit before 十 and the units after it. For 10 to 19, start with 十.",
+   "दहाई 十 से पहले और इकाई बाद में रखें। 10 से 19 तक 十 से शुरू करें।",
+   "Tens digit 十 se pehle, units baad mein. 10 se 19 tak 十 se shuru karo.",
+   "दशकाचा अंक 十 आधी व एककाचा नंतर ठेवा. १० ते १९ साठी आधी 十 लिहा."
+  ],
+  "tip": [
+   "四, 七 and 九 also have readings し, しち and く. Learn these with time expressions.",
+   "四, 七 और 九 को し, しち और く भी पढ़ते हैं। समय के साथ सीखें।",
+   "四, 七 aur 九 ko し, しち aur く bhi padhte hain. Time ke saath seekho.",
+   "四, 七 व 九 यांचे し, しち व く असेही वाचन होते. वेळेसोबत शिका."
+  ],
+  "words": [
+   [
+    "零",
+    "れい",
+    [
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   ],
+   [
+    "一",
+    "いち",
+    [
+     "1",
+     "1",
+     "1",
+     "1"
+    ]
+   ],
+   [
+    "二",
+    "に",
+    [
+     "2",
+     "2",
+     "2",
+     "2"
+    ]
+   ],
+   [
+    "三",
+    "さん",
+    [
+     "3",
+     "3",
+     "3",
+     "3"
+    ]
+   ],
+   [
+    "四",
+    "よん",
+    [
+     "4",
+     "4",
+     "4",
+     "4"
+    ]
+   ],
+   [
+    "五",
+    "ご",
+    [
+     "5",
+     "5",
+     "5",
+     "5"
+    ]
+   ],
+   [
+    "六",
+    "ろく",
+    [
+     "6",
+     "6",
+     "6",
+     "6"
+    ]
+   ],
+   [
+    "七",
+    "なな",
+    [
+     "7",
+     "7",
+     "7",
+     "7"
+    ]
+   ],
+   [
+    "八",
+    "はち",
+    [
+     "8",
+     "8",
+     "8",
+     "8"
+    ]
+   ],
+   [
+    "九",
+    "きゅう",
+    [
+     "9",
+     "9",
+     "9",
+     "9"
+    ]
+   ],
+   [
+    "十",
+    "じゅう",
+    [
+     "10",
+     "10",
+     "10",
+     "10"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "十五",
+    "じゅうご",
+    [
+     "fifteen",
+     "पंद्रह",
+     "pandrah",
+     "पंधरा"
+    ]
+   ],
+   [
+    "二十三",
+    "にじゅうさん",
+    [
+     "twenty-three",
+     "तेईस",
+     "teyees",
+     "तेवीस"
+    ]
+   ]
+  ],
+  "gap": [
+   "42 → ＿",
+   "四十二",
+   [
+    "二十四",
+    "四二",
+    "十四"
+   ],
+   [
+    "Put the tens digit before 十 and the units after it. For 10 to 19, start with 十.",
+    "दहाई 十 से पहले और इकाई बाद में रखें। 10 से 19 तक 十 से शुरू करें।",
+    "Tens digit 十 se pehle, units baad mein. 10 se 19 tak 十 se shuru karo.",
+    "दशकाचा अंक 十 आधी व एककाचा नंतर ठेवा. १० ते १९ साठी आधी 十 लिहा."
+   ]
+  ],
+  "read": [
+   "三十八",
+   "さんじゅうはち",
+   "三十八 → ？",
+   "38",
+   [
+    "83",
+    "18",
+    "30"
+   ],
+   [
+    "Three tens and eight.",
+    "तीन दहाई और आठ।",
+    "Teen tens aur aath.",
+    "तीन दशक व आठ."
+   ]
+  ],
+  "kana": false
+ },
+ {
+  "id": "F-15",
+  "title": [
+   "Telling time",
+   "समय बताना",
+   "Time batana",
+   "वेळ सांगणे"
+  ],
+  "rule": "今、～時～分です。",
+  "explain": [
+   "Add 時 for the hour and 分 for minutes. Four, seven and nine o’clock use よじ, しちじ and くじ. 半 means half past.",
+   "घंटे के लिए 時, मिनट के लिए 分 जोड़ें। चार, सात और नौ बजे よじ, しちじ और くじ हैं। 半 यानी साढ़े।",
+   "Hours ke liye 時, minutes ke liye 分. 4, 7 aur 9 baje よじ, しちじ aur くじ hain. 半 matlab half past.",
+   "तासाला 時 व मिनिटांना 分 जोडा. चार, सात व नऊसाठी よじ, しちじ व くじ येते. 半 म्हणजे साडे."
+  ],
+  "tip": [
+   "分 changes sound. Compare いっぷん with にふん.",
+   "分 का स्वर बदलता है। いっぷん और にふん सुनें।",
+   "分 ka sound badalta hai. いっぷん aur にふん suno.",
+   "分 चा उच्चार बदलतो. いっぷん आणि にふん ऐका."
+  ],
+  "words": [
+   [
+    "今",
+    "いま",
+    [
+     "now",
+     "अभी",
+     "abhi",
+     "आता"
+    ]
+   ],
+   [
+    "何時",
+    "なんじ",
+    [
+     "what time",
+     "कितने बजे",
+     "kitne baje",
+     "किती वाजता"
+    ]
+   ],
+   [
+    "一分",
+    "いっぷん",
+    [
+     "one minute",
+     "एक मिनट",
+     "ek minute",
+     "एक मिनिट"
+    ]
+   ],
+   [
+    "二分",
+    "にふん",
+    [
+     "two minutes",
+     "दो मिनट",
+     "do minute",
+     "दोन मिनिटे"
+    ]
+   ],
+   [
+    "五分",
+    "ごふん",
+    [
+     "five minutes",
+     "पाँच मिनट",
+     "paanch minute",
+     "पाच मिनिटे"
+    ]
+   ],
+   [
+    "十分",
+    "じゅっぷん",
+    [
+     "ten minutes",
+     "दस मिनट",
+     "das minute",
+     "दहा मिनिटे"
+    ]
+   ],
+   [
+    "半",
+    "はん",
+    [
+     "half",
+     "आधा",
+     "aadha",
+     "अर्धा"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "今、四時半です。",
+    "いま、よじはんです。",
+    [
+     "It is 4:30.",
+     "अभी साढ़े चार बजे हैं।",
+     "Abhi saadhe chaar baje hain.",
+     "आता साडेचार वाजले आहेत."
+    ]
+   ],
+   [
+    "七時五分です。",
+    "しちじごふんです。",
+    [
+     "It is 7:05.",
+     "सात बजकर पाँच मिनट हैं।",
+     "Saat bajkar paanch minute hain.",
+     "सात वाजून पाच मिनिटे झाली."
+    ]
+   ]
+  ],
+  "gap": [
+   "九時 → ＿",
+   "くじ",
+   [
+    "きゅうじ",
+    "ここのじ",
+    "きゅじ"
+   ],
+   [
+    "Add 時 for the hour and 分 for minutes. Four, seven and nine o’clock use よじ, しちじ and くじ. 半 means half past.",
+    "घंटे के लिए 時, मिनट के लिए 分 जोड़ें। चार, सात और नौ बजे よじ, しちじ और くじ हैं। 半 यानी साढ़े।",
+    "Hours ke liye 時, minutes ke liye 分. 4, 7 aur 9 baje よじ, しちじ aur くじ hain. 半 matlab half past.",
+    "तासाला 時 व मिनिटांना 分 जोडा. चार, सात व नऊसाठी よじ, しちじ व くじ येते. 半 म्हणजे साडे."
+   ]
+  ],
+  "read": [
+   "今、何時ですか。六時半です。",
+   "いま、なんじですか。ろくじはんです。",
+   "今、何時ですか。",
+   "6:30",
+   [
+    "6:05",
+    "7:30",
+    "6:00"
+   ],
+   [
+    "半 adds thirty minutes.",
+    "半 से तीस मिनट जुड़ते हैं।",
+    "半 se 30 minutes judte hain.",
+    "半 मुळे तीस मिनिटे वाढतात."
+   ]
+  ],
+  "kana": false
+ },
+ {
+  "id": "F-16",
+  "title": [
+   "Calendar dates",
+   "तारीखें",
+   "Dates padhna",
+   "दिनांक"
+  ],
+  "rule": "月 ＋ 日",
+  "explain": [
+   "Month comes before day. Add がつ to the month number. April, July and September are しがつ, しちがつ and くがつ.",
+   "पहले महीना, फिर दिन। महीने की संख्या में がつ लगाएँ। अप्रैल, जुलाई और सितंबर しがつ, しちがつ और くがつ हैं।",
+   "Pehle month, phir day. Month number ke baad がつ. April, July, September ko しがつ, しちがつ, くがつ bolo.",
+   "आधी महिना मग दिवस. महिन्याच्या अंकाला がつ जोडा. एप्रिल, जुलै व सप्टेंबरसाठी しがつ, しちがつ व くがつ येते."
+  ],
+  "tip": [
+   "Memorize days 1–10, 14, 20 and 24 separately. 19 is じゅうくにち.",
+   "1–10, 14, 20 और 24 की तारीखें अलग याद करें। 19 को じゅうくにち कहते हैं।",
+   "1–10, 14, 20 aur 24 alag yaad karo. 19 ko じゅうくにち kehte hain.",
+   "१–१०, १४, २० व २४ वेगळे लक्षात ठेवा. १९ ला じゅうくにち म्हणतात."
+  ],
+  "words": [
+   [
+    "一日",
+    "ついたち",
+    [
+     "date 1",
+     "1 तारीख",
+     "1 tareekh",
+     "1 तारीख"
+    ]
+   ],
+   [
+    "二日",
+    "ふつか",
+    [
+     "date 2",
+     "2 तारीख",
+     "2 tareekh",
+     "2 तारीख"
+    ]
+   ],
+   [
+    "三日",
+    "みっか",
+    [
+     "date 3",
+     "3 तारीख",
+     "3 tareekh",
+     "3 तारीख"
+    ]
+   ],
+   [
+    "四日",
+    "よっか",
+    [
+     "date 4",
+     "4 तारीख",
+     "4 tareekh",
+     "4 तारीख"
+    ]
+   ],
+   [
+    "五日",
+    "いつか",
+    [
+     "date 5",
+     "5 तारीख",
+     "5 tareekh",
+     "5 तारीख"
+    ]
+   ],
+   [
+    "六日",
+    "むいか",
+    [
+     "date 6",
+     "6 तारीख",
+     "6 tareekh",
+     "6 तारीख"
+    ]
+   ],
+   [
+    "七日",
+    "なのか",
+    [
+     "date 7",
+     "7 तारीख",
+     "7 tareekh",
+     "7 तारीख"
+    ]
+   ],
+   [
+    "八日",
+    "ようか",
+    [
+     "date 8",
+     "8 तारीख",
+     "8 tareekh",
+     "8 तारीख"
+    ]
+   ],
+   [
+    "九日",
+    "ここのか",
+    [
+     "date 9",
+     "9 तारीख",
+     "9 tareekh",
+     "9 तारीख"
+    ]
+   ],
+   [
+    "十日",
+    "とおか",
+    [
+     "date 10",
+     "10 तारीख",
+     "10 tareekh",
+     "10 तारीख"
+    ]
+   ],
+   [
+    "十四日",
+    "じゅうよっか",
+    [
+     "date 14",
+     "14 तारीख",
+     "14 tareekh",
+     "14 तारीख"
+    ]
+   ],
+   [
+    "二十日",
+    "はつか",
+    [
+     "date 20",
+     "20 तारीख",
+     "20 tareekh",
+     "20 तारीख"
+    ]
+   ],
+   [
+    "二十四日",
+    "にじゅうよっか",
+    [
+     "date 24",
+     "24 तारीख",
+     "24 tareekh",
+     "24 तारीख"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "四月一日",
+    "しがつついたち",
+    [
+     "April 1",
+     "1 अप्रैल",
+     "1 April",
+     "१ एप्रिल"
+    ]
+   ],
+   [
+    "七月七日",
+    "しちがつなのか",
+    [
+     "July 7",
+     "7 जुलाई",
+     "7 July",
+     "७ जुलै"
+    ]
+   ]
+  ],
+  "gap": [
+   "九月 → ＿",
+   "くがつ",
+   [
+    "きゅうがつ",
+    "くげつ",
+    "ここのがつ"
+   ],
+   [
+    "Month comes before day. Add がつ to the month number. April, July and September are しがつ, しちがつ and くがつ.",
+    "पहले महीना, फिर दिन। महीने की संख्या में がつ लगाएँ। अप्रैल, जुलाई और सितंबर しがつ, しちがつ और くがつ हैं।",
+    "Pehle month, phir day. Month number ke baad がつ. April, July, September ko しがつ, しちがつ, くがつ bolo.",
+    "आधी महिना मग दिवस. महिन्याच्या अंकाला がつ जोडा. एप्रिल, जुलै व सप्टेंबरसाठी しがつ, しちがつ व くがつ येते."
+   ]
+  ],
+  "read": [
+   "きょうは五月五日です。",
+   "きょうはごがついつかです。",
+   "きょうは？",
+   "5月5日",
+   [
+    "5月4日",
+    "4月5日",
+    "4月4日"
+   ],
+   [
+    "五月 is May. 五日 is the fifth.",
+    "五月 मई, 五日 पाँच तारीख है।",
+    "五月 May aur 五日 paanch tareekh hai.",
+    "五月 मे व 五日 पाच तारीख आहे."
+   ]
+  ],
+  "kana": false
+ },
+ {
+  "id": "F-17",
+  "title": [
+   "Counting things",
+   "चीज़ें गिनना",
+   "Cheezein ginna",
+   "वस्तू मोजणे"
+  ],
+  "rule": "～つ　・　～人　・　～枚",
+  "explain": [
+   "Use the native series for general objects up to ten. Count people with 人 and flat things with 枚. ください means please give me.",
+   "दस तक सामान्य चीज़ों के लिए पारंपरिक गिनती लें। 人 लोग और 枚 चपटी चीज़ें गिनता है। ください यानी कृपया दें।",
+   "Dus tak general cheezon ke liye native counting. 人 logon ke liye aur 枚 flat objects ke liye hai. ください matlab please dijiye.",
+   "दहापर्यंत सामान्य वस्तूंसाठी मूळ मोजणी वापरा. माणसांसाठी 人 व सपाट वस्तूंसाठी 枚 वापरा. ください म्हणजे कृपया द्या."
+  ],
+  "tip": [
+   "One person is ひとり and two people are ふたり. From three, use さんにん and so on.",
+   "एक व्यक्ति ひとり और दो ふたり हैं। तीन से さんにん जैसे रूप हैं।",
+   "Ek person ひとり, do ふたり. Teen se さんにん jaise forms hain.",
+   "एक व्यक्ती ひとり, दोन ふたり. तीनपासून さんにん अशी रूपे येतात."
+  ],
+  "words": [
+   [
+    "一つ",
+    "ひとつ",
+    [
+     "one item",
+     "एक चीज़",
+     "ek cheez",
+     "एक वस्तू"
+    ]
+   ],
+   [
+    "二つ",
+    "ふたつ",
+    [
+     "two items",
+     "दो चीज़ें",
+     "do cheezein",
+     "दोन वस्तू"
+    ]
+   ],
+   [
+    "三つ",
+    "みっつ",
+    [
+     "three items",
+     "तीन चीज़ें",
+     "teen cheezein",
+     "तीन वस्तू"
+    ]
+   ],
+   [
+    "四つ",
+    "よっつ",
+    [
+     "four items",
+     "चार चीज़ें",
+     "chaar cheezein",
+     "चार वस्तू"
+    ]
+   ],
+   [
+    "五つ",
+    "いつつ",
+    [
+     "five items",
+     "पाँच चीज़ें",
+     "paanch cheezein",
+     "पाच वस्तू"
+    ]
+   ],
+   [
+    "六つ",
+    "むっつ",
+    [
+     "six items",
+     "छह चीज़ें",
+     "chhe cheezein",
+     "सहा वस्तू"
+    ]
+   ],
+   [
+    "七つ",
+    "ななつ",
+    [
+     "seven items",
+     "सात चीज़ें",
+     "saat cheezein",
+     "सात वस्तू"
+    ]
+   ],
+   [
+    "八つ",
+    "やっつ",
+    [
+     "eight items",
+     "आठ चीज़ें",
+     "aath cheezein",
+     "आठ वस्तू"
+    ]
+   ],
+   [
+    "九つ",
+    "ここのつ",
+    [
+     "nine items",
+     "नौ चीज़ें",
+     "nau cheezein",
+     "नऊ वस्तू"
+    ]
+   ],
+   [
+    "十",
+    "とお",
+    [
+     "ten items",
+     "दस चीज़ें",
+     "das cheezein",
+     "दहा वस्तू"
+    ]
+   ],
+   [
+    "一人",
+    "ひとり",
+    [
+     "one person",
+     "एक व्यक्ति",
+     "ek insaan",
+     "एक व्यक्ती"
+    ]
+   ],
+   [
+    "二人",
+    "ふたり",
+    [
+     "two people",
+     "दो लोग",
+     "do log",
+     "दोन जण"
+    ]
+   ],
+   [
+    "三枚",
+    "さんまい",
+    [
+     "three sheets",
+     "तीन पन्ने",
+     "teen sheets",
+     "तीन पत्रके"
+    ]
+   ]
+  ],
+  "examples": [
+   [
+    "二人です。",
+    "ふたりです。",
+    [
+     "There are two of us.",
+     "हम दो हैं।",
+     "Hum do hain.",
+     "आम्ही दोघे आहोत."
+    ]
+   ],
+   [
+    "パンを二つください。",
+    "ぱんをふたつください。",
+    [
+     "Two bread rolls, please.",
+     "दो ब्रेड रोल दीजिए।",
+     "Do bread rolls dijiye.",
+     "दोन पाव द्या."
+    ]
+   ]
+  ],
+  "gap": [
+   "二人 → ＿",
+   "ふたり",
+   [
+    "ににん",
+    "ふたつ",
+    "にまい"
+   ],
+   [
+    "Use the native series for general objects up to ten. Count people with 人 and flat things with 枚. ください means please give me.",
+    "दस तक सामान्य चीज़ों के लिए पारंपरिक गिनती लें। 人 लोग और 枚 चपटी चीज़ें गिनता है। ください यानी कृपया दें।",
+    "Dus tak general cheezon ke liye native counting. 人 logon ke liye aur 枚 flat objects ke liye hai. ください matlab please dijiye.",
+    "दहापर्यंत सामान्य वस्तूंसाठी मूळ मोजणी वापरा. माणसांसाठी 人 व सपाट वस्तूंसाठी 枚 वापरा. ください म्हणजे कृपया द्या."
+   ]
+  ],
+  "read": [
+   "パンを三つください。",
+   "ぱんをみっつください。",
+   "パン → ？",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   [
+    "三つ counts three items.",
+    "三つ यानी तीन चीज़ें।",
+    "三つ matlab teen cheezein.",
+    "三つ म्हणजे तीन वस्तू."
+   ]
+  ],
+  "kana": false
+ }
+]

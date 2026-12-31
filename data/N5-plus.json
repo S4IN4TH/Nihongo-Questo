@@ -1,0 +1,1222 @@
+[
+ {
+  "id": "N5-R01",
+  "parent": "N5-01",
+  "title": [
+   "Seeking agreement",
+   "सहमति लेना",
+   "Haan mein haan",
+   "दुजोरा घेणे"
+  ],
+  "rule": "文 ＋ ね",
+  "explain": [
+   "Add ね to invite agreement about something shared.",
+   "सामने वाले से सहमति चाहें तो अंत में ね लगाएँ।",
+   "Dono ko jo baat pata hai, us par agreement ke liye ね lagao.",
+   "समोरच्याचा दुजोरा हवा असेल तर शेवटी ね लावा."
+  ],
+  "examples": [
+   [
+    "いい天気ですね。",
+    "いいてんきですね。",
+    [
+     "Lovely weather, isn’t it?",
+     "मौसम अच्छा है ना?",
+     "Mausam achha hai na?",
+     "हवा छान आहे ना?"
+    ]
+   ]
+  ],
+  "gap": [
+   "「きれいな花です＿。」「ええ、きれいですね。」",
+   "ね",
+   [
+    "を",
+    "で",
+    "の"
+   ],
+   [
+    "Add ね to invite agreement about something shared.",
+    "सामने वाले से सहमति चाहें तो अंत में ね लगाएँ।",
+    "Dono ko jo baat pata hai, us par agreement ke liye ね lagao.",
+    "समोरच्याचा दुजोरा हवा असेल तर शेवटी ね लावा."
+   ]
+  ],
+  "read": [
+   "「今日は暑いですね。」「そうですね。水を飲みましょう。」",
+   "「きょうはあついですね。」「そうですね。みずをのみましょう。」",
+   "二人は何を飲みますか。",
+   "水",
+   [
+    "お茶",
+    "牛乳",
+    "コーヒー"
+   ],
+   [
+    "水 means water. Both agree it is hot.",
+    "水 यानी पानी। दोनों गर्मी की बात मानते हैं।",
+    "Garmi hai, isliye 水 yaani paani piyenge.",
+    "水 म्हणजे पाणी. दोघांनाही उकडतंय."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R02",
+  "parent": "N5-02",
+  "title": [
+   "Giving new information",
+   "नई बात बताना",
+   "Nayi baat batana",
+   "नवी माहिती देणे"
+  ],
+  "rule": "文 ＋ よ",
+  "explain": [
+   "Use よ when telling someone something they may have missed.",
+   "जो बात शायद दूसरे को मालूम नहीं, उसके लिए よ लगाएँ।",
+   "Saamne wale ko nayi baat batani hai to よ lagao.",
+   "समोरच्याला माहीत नसलेली गोष्ट सांगताना よ लावा."
+  ],
+  "examples": [
+   [
+    "駅はあそこですよ。",
+    "えきはあそこですよ。",
+    [
+     "The station is over there.",
+     "स्टेशन वहाँ है।",
+     "Station wahan hai.",
+     "स्टेशन तिकडे आहे."
+    ]
+   ]
+  ],
+  "gap": [
+   "「今日は休みですか。」「いいえ、仕事です＿。」",
+   "よ",
+   [
+    "を",
+    "と",
+    "で"
+   ],
+   [
+    "Use よ when telling someone something they may have missed.",
+    "जो बात शायद दूसरे को मालूम नहीं, उसके लिए よ लगाएँ।",
+    "Saamne wale ko nayi baat batani hai to よ lagao.",
+    "समोरच्याला माहीत नसलेली गोष्ट सांगताना よ लावा."
+   ]
+  ],
+  "read": [
+   "「銀行はどこですか。」「郵便局の隣ですよ。」",
+   "「ぎんこうはどこですか。」「ゆうびんきょくのとなりですよ。」",
+   "銀行はどこですか。",
+   "郵便局の隣",
+   [
+    "駅の前",
+    "学校の中",
+    "店の上"
+   ],
+   [
+    "隣 means next door.",
+    "隣 का मतलब बगल में है।",
+    "隣 yaani bilkul bagal mein.",
+    "隣 म्हणजे शेजारी."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R04",
+  "parent": "N5-04",
+  "title": [
+   "Leaving out a noun",
+   "संज्ञा छोड़ना",
+   "Noun skip karna",
+   "नाम गाळणे"
+  ],
+  "rule": "人 の（名詞の省略）",
+  "explain": [
+   "After の you can omit an already understood thing.",
+   "चीज़ का नाम साफ़ हो तो の के बाद उसे दोहराना ज़रूरी नहीं।",
+   "Cheez clear ho to の ke baad naam repeat mat karo.",
+   "वस्तू माहीत असल्यास の नंतर तिचे नाव गाळता येते."
+  ],
+  "examples": [
+   [
+    "この本は私のです。",
+    "このほんはわたしのです。",
+    [
+     "This book is mine.",
+     "यह किताब मेरी है।",
+     "Yeh kitaab meri hai.",
+     "हे पुस्तक माझं आहे."
+    ]
+   ]
+  ],
+  "gap": [
+   "「だれのかさですか。」「姉＿です。」",
+   "の",
+   [
+    "に",
+    "で",
+    "も"
+   ],
+   [
+    "After の you can omit an already understood thing.",
+    "चीज़ का नाम साफ़ हो तो の के बाद उसे दोहराना ज़रूरी नहीं।",
+    "Cheez clear ho to の ke baad naam repeat mat karo.",
+    "वस्तू माहीत असल्यास の नंतर तिचे नाव गाळता येते."
+   ]
+  ],
+  "read": [
+   "机の上のペンは父のです。かばんの中のペンは私のです。",
+   "つくえのうえのぺんはちちのです。かばんのなかのぺんはわたしのです。",
+   "私のペンはどこですか。",
+   "かばんの中",
+   [
+    "机の上",
+    "いすの下",
+    "箱の中"
+   ],
+   [
+    "私の stands for 私のペン in the second sentence.",
+    "दूसरे वाक्य में 私の यानी मेरी कलम है।",
+    "Doosre sentence mein 私の matlab mera pen.",
+    "दुसऱ्या वाक्यात 私の म्हणजे माझं पेन."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R06",
+  "parent": "N5-06",
+  "title": [
+   "Two alternatives",
+   "दो विकल्प",
+   "Do options",
+   "दोन पर्याय"
+  ],
+  "rule": "A か B",
+  "explain": [
+   "Between two nouns か offers a choice. と lists both.",
+   "दो नामों के बीच か एक विकल्प देता है। と दोनों जोड़ता है।",
+   "A ya B ke liye か, dono ke liye と.",
+   "दोन नावांमध्ये か म्हणजे किंवा. と म्हणजे आणि."
+  ],
+  "examples": [
+   [
+    "パンかご飯を食べます。",
+    "ぱんかごはんをたべます。",
+    [
+     "I’ll have bread or rice.",
+     "मैं ब्रेड या चावल खाऊँगा।",
+     "Bread ya rice khaaunga.",
+     "मी ब्रेड किंवा भात खाईन."
+    ]
+   ]
+  ],
+  "gap": [
+   "「りんごとみかんを両方ですか。」「いいえ、りんご＿みかん、どちらか一つです。」",
+   "か",
+   [
+    "を",
+    "が",
+    "で"
+   ],
+   [
+    "Between two nouns か offers a choice. と lists both.",
+    "दो नामों के बीच か एक विकल्प देता है। と दोनों जोड़ता है।",
+    "A ya B ke liye か, dono ke liye と.",
+    "दोन नावांमध्ये か म्हणजे किंवा. と म्हणजे आणि."
+   ]
+  ],
+  "read": [
+   "朝はパンかご飯を食べます。今朝はパンでした。",
+   "あさはぱんかごはんをたべます。けさはぱんでした。",
+   "今朝、何を食べましたか。",
+   "パン",
+   [
+    "ご飯",
+    "パンとご飯",
+    "何も食べませんでした"
+   ],
+   [
+    "今朝 narrows it to this morning.",
+    "今朝 का मतलब आज सुबह है।",
+    "今朝 yaani sirf aaj subah.",
+    "今朝 म्हणजे आज सकाळी."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R07",
+  "parent": "N5-07",
+  "title": [
+   "Which one?",
+   "कौन सा?",
+   "Kaunsa?",
+   "कोणतं?"
+  ],
+  "rule": "どの ＋ N ／ どれ",
+  "explain": [
+   "Put どの before a noun. Use どれ on its own.",
+   "संज्ञा से पहले どの और अकेले どれ बोलें।",
+   "Noun saath hai to どの, akele どれ.",
+   "नामापूर्वी どの, स्वतंत्रपणे どれ वापरा."
+  ],
+  "examples": [
+   [
+    "どの車が好きですか。",
+    "どのくるまがすきですか。",
+    [
+     "Which car do you like?",
+     "आपको कौन सी गाड़ी पसंद है?",
+     "Kaunsi car pasand hai?",
+     "तुम्हाला कोणती गाडी आवडते?"
+    ]
+   ]
+  ],
+  "gap": [
+   "＿本を買いますか。",
+   "どの",
+   [
+    "どれ",
+    "どこ",
+    "だれ"
+   ],
+   [
+    "Put どの before a noun. Use どれ on its own.",
+    "संज्ञा से पहले どの और अकेले どれ बोलें।",
+    "Noun saath hai to どの, akele どれ.",
+    "नामापूर्वी どの, स्वतंत्रपणे どれ वापरा."
+   ]
+  ],
+  "read": [
+   "「どのシャツがいいですか。」「白いのがいいです。青いのは小さいです。」",
+   "「どのしゃつがいいですか。」「しろいのがいいです。あおいのはちいさいです。」",
+   "どのシャツを選びますか。",
+   "白いシャツ",
+   [
+    "青いシャツ",
+    "赤いシャツ",
+    "黒いシャツ"
+   ],
+   [
+    "白いの is the white one. The blue shirt is small.",
+    "白いの यानी सफ़ेद वाली। नीली छोटी है।",
+    "White shirt chahiye. Blue wali chhoti hai.",
+    "पांढरा शर्ट हवा आहे. निळा लहान आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R09",
+  "parent": "N5-09",
+  "title": [
+   "Polite directions",
+   "विनम्र दिशा बताना",
+   "Polite directions",
+   "नम्रपणे दिशा सांगणे"
+  ],
+  "rule": "こちら・そちら・あちら",
+  "explain": [
+   "こちら points near you, そちら near the listener and あちら away from both.",
+   "こちら मेरे पास, そちら आपके पास और あちら हम दोनों से दूर है।",
+   "こちら meri taraf, そちら aapki taraf, あちら dono se door.",
+   "こちら माझ्याकडे, そちら तुमच्याकडे, あちら दोघांपासून दूर."
+  ],
+  "examples": [
+   [
+    "受付はこちらです。",
+    "うけつけはこちらです。",
+    [
+     "Reception is this way.",
+     "स्वागत कक्ष इधर है।",
+     "Reception idhar hai.",
+     "स्वागतकक्ष या बाजूला आहे."
+    ]
+   ]
+  ],
+  "gap": [
+   "「トイレはどちらですか。」「＿です。」",
+   "あちら",
+   [
+    "いつ",
+    "どなた",
+    "いくら"
+   ],
+   [
+    "こちら points near you, そちら near the listener and あちら away from both.",
+    "こちら मेरे पास, そちら आपके पास और あちら हम दोनों से दूर है।",
+    "こちら meri taraf, そちら aapki taraf, あちら dono se door.",
+    "こちら माझ्याकडे, そちら तुमच्याकडे, あちら दोघांपासून दूर."
+   ]
+  ],
+  "read": [
+   "「会議室はこちらですか。」「いいえ、あちらです。階段の右です。」",
+   "「かいぎしつはこちらですか。」「いいえ、あちらです。かいだんのみぎです。」",
+   "会議室は階段のどちらですか。",
+   "右",
+   [
+    "左",
+    "上",
+    "下"
+   ],
+   [
+    "階段の右 locates the room to the right of the stairs.",
+    "階段の右 यानी सीढ़ियों के दाईं ओर।",
+    "Stairs ke right ko 階段の右 kehte hain.",
+    "階段の右 म्हणजे जिन्याच्या उजवीकडे."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R13",
+  "parent": "N5-13",
+  "title": [
+   "Nothing",
+   "कुछ भी नहीं",
+   "Kuch bhi nahi",
+   "काहीच नाही"
+  ],
+  "rule": "何も ＋ 否定",
+  "explain": [
+   "Use 何も with a negative ending for nothing.",
+   "कुछ भी नहीं के लिए 何も के साथ नकार लगाएँ।",
+   "何も ke baad negative ending chahiye.",
+   "काहीच नाही म्हणताना 何も सोबत नकार द्या."
+  ],
+  "examples": [
+   [
+    "箱に何もありません。",
+    "はこになにもありません。",
+    [
+     "The box is empty.",
+     "डिब्बे में कुछ नहीं है।",
+     "Box mein kuch bhi nahi hai.",
+     "पेटीत काहीच नाही."
+    ]
+   ]
+  ],
+  "gap": [
+   "冷蔵庫は空です。何＿ありません。",
+   "も",
+   [
+    "を",
+    "に",
+    "で"
+   ],
+   [
+    "Use 何も with a negative ending for nothing.",
+    "कुछ भी नहीं के लिए 何も के साथ नकार लगाएँ।",
+    "何も ke baad negative ending chahiye.",
+    "काहीच नाही म्हणताना 何も सोबत नकार द्या."
+   ]
+  ],
+  "read": [
+   "昨日は冷蔵庫に卵がありました。今は何もありません。",
+   "きのうはれいぞうこにたまごがありました。いまはなにもありません。",
+   "今、冷蔵庫には何がありますか。",
+   "何もありません",
+   [
+    "卵",
+    "魚",
+    "肉"
+   ],
+   [
+    "The eggs were there yesterday. 今 refers to now.",
+    "अंडे कल थे। 今 अभी का समय है।",
+    "Ande kal the. 今 abhi hai.",
+    "अंडी काल होती. 今 म्हणजे आता."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R14",
+  "parent": "N5-14",
+  "title": [
+   "Nobody",
+   "कोई भी नहीं",
+   "Koi bhi nahi",
+   "कोणीच नाही"
+  ],
+  "rule": "だれも ＋ 否定",
+  "explain": [
+   "With a negative verb, だれも means nobody.",
+   "नकारात्मक क्रिया के साथ だれも यानी कोई नहीं।",
+   "Negative verb ke saath だれも matlab koi nahi.",
+   "नकारार्थी क्रियेसोबत だれも म्हणजे कोणीच नाही."
+  ],
+  "examples": [
+   [
+    "教室にはだれもいません。",
+    "きょうしつにはだれもいません。",
+    [
+     "Nobody is in the classroom.",
+     "कक्षा में कोई नहीं है।",
+     "Classroom mein koi nahi hai.",
+     "वर्गात कोणीच नाही."
+    ]
+   ]
+  ],
+  "gap": [
+   "公園には人が一人もいません。＿いません。",
+   "だれも",
+   [
+    "どの",
+    "どこで",
+    "どれを"
+   ],
+   [
+    "With a negative verb, だれも means nobody.",
+    "नकारात्मक क्रिया के साथ だれも यानी कोई नहीं।",
+    "Negative verb ke saath だれも matlab koi nahi.",
+    "नकारार्थी क्रियेसोबत だれも म्हणजे कोणीच नाही."
+   ]
+  ],
+  "read": [
+   "家にだれもいません。母は会社にいます。弟は学校です。",
+   "いえにだれもいません。はははかいしゃにいます。おとうとはがっこうです。",
+   "弟はどこにいますか。",
+   "学校",
+   [
+    "会社",
+    "家",
+    "公園"
+   ],
+   [
+    "弟 is the younger brother. 学校 means school.",
+    "弟 छोटा भाई है। 学校 स्कूल है।",
+    "Chhota bhai school mein hai.",
+    "धाकटा भाऊ शाळेत आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R16",
+  "parent": "N5-16",
+  "title": [
+   "Asking what kind",
+   "कैसा या कैसी",
+   "Kaisa ya kaisi",
+   "कसं आहे?"
+  ],
+  "rule": "どんな ＋ N",
+  "explain": [
+   "どんな asks for a description. どの asks you to choose.",
+   "どんな से विशेषता पूछें। どの से चुनाव पूछें।",
+   "Description ke liye どんな, choice ke liye どの.",
+   "वर्णनासाठी どんな, निवडीसाठी どの वापरा."
+  ],
+  "examples": [
+   [
+    "どんな町ですか。",
+    "どんなまちですか。",
+    [
+     "What is the town like?",
+     "शहर कैसा है?",
+     "Shehar kaisa hai?",
+     "शहर कसं आहे?"
+    ]
+   ]
+  ],
+  "gap": [
+   "「＿人ですか。」「とても親切な人です。」",
+   "どんな",
+   [
+    "どう",
+    "だれ",
+    "どれ"
+   ],
+   [
+    "どんな asks for a description. どの asks you to choose.",
+    "どんな से विशेषता पूछें। どの से चुनाव पूछें।",
+    "Description ke liye どんな, choice ke liye どの.",
+    "वर्णनासाठी どんな, निवडीसाठी どの वापरा."
+   ]
+  ],
+  "read": [
+   "「新しい学校はどんな学校ですか。」「大きい学校です。先生も親切です。」",
+   "「あたらしいがっこうはどんながっこうですか。」「おおきいがっこうです。せんせいもしんせつです。」",
+   "新しい学校はどうですか。",
+   "大きいです",
+   [
+    "小さいです",
+    "古いです",
+    "遠いです"
+   ],
+   [
+    "大きい describes the school. 親切 describes the teachers.",
+    "大きい स्कूल के लिए और 親切 शिक्षकों के लिए है।",
+    "School bada hai. Teachers helpful hain.",
+    "शाळा मोठी आहे. शिक्षक मदत करतात."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R18",
+  "parent": "N5-18",
+  "title": [
+   "Linking descriptions",
+   "गुण जोड़ना",
+   "Do qualities jodna",
+   "गुण जोडणे"
+  ],
+  "rule": "い形容詞 → くて ／ な形容詞 → で",
+  "explain": [
+   "Replace final い with くて. A な-adjective stem takes で.",
+   "अंतिम い हटाकर くて जोड़ें। な विशेषण के मूल में で लगाएँ।",
+   "Last い ki jagah くて. Na-adjective ke stem par で.",
+   "शेवटच्या い ऐवजी くて. な विशेषणाच्या मूळ रूपाला で लावा."
+  ],
+  "examples": [
+   [
+    "この部屋は広くて静かです。",
+    "このへやはひろくてしずかです。",
+    [
+     "This room is spacious and quiet.",
+     "यह कमरा बड़ा और शांत है।",
+     "Room spacious aur shaant hai.",
+     "खोली प्रशस्त आणि शांत आहे."
+    ]
+   ]
+  ],
+  "gap": [
+   "この店は安＿おいしいです。",
+   "くて",
+   [
+    "いで",
+    "くに",
+    "いな"
+   ],
+   [
+    "Replace final い with くて. A な-adjective stem takes で.",
+    "अंतिम い हटाकर くて जोड़ें। な विशेषण के मूल में で लगाएँ।",
+    "Last い ki jagah くて. Na-adjective ke stem par で.",
+    "शेवटच्या い ऐवजी くて. な विशेषणाच्या मूळ रूपाला で लावा."
+   ]
+  ],
+  "read": [
+   "駅の近くの店は安くて便利です。でも、いつも人が多いです。",
+   "えきのちかくのみせはやすくてべんりです。でも、いつもひとがおおいです。",
+   "店のどこが便利ですか。",
+   "駅に近いこと",
+   [
+    "人が多いこと",
+    "駅から遠いこと",
+    "休みが多いこと"
+   ],
+   [
+    "駅の近く means near the station.",
+    "駅の近く यानी स्टेशन के पास।",
+    "Station ke paas hai, isliye convenient hai.",
+    "दुकान स्टेशनजवळ आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R22",
+  "parent": "N5-22",
+  "title": [
+   "A favorite thing",
+   "पसंद की चीज़",
+   "Pasand ki cheez",
+   "आवडती वस्तू"
+  ],
+  "rule": "好きな ＋ N",
+  "explain": [
+   "好き takes な before a noun. Mark what you like with が in Aが好きです.",
+   "संज्ञा से पहले 好きな लगाएँ। Aが好きです में पसंद की चीज़ पर が है।",
+   "Noun se pehle 好きな lagao. Aが好きです mein A pasand hai.",
+   "नामापूर्वी 好きな लिहा. Aが好きです मध्ये A आवडतं."
+  ],
+  "examples": [
+   [
+    "好きな色は青です。",
+    "すきないろはあおです。",
+    [
+     "My favorite color is blue.",
+     "मेरा पसंदीदा रंग नीला है।",
+     "Mera favourite colour blue hai.",
+     "माझा आवडता रंग निळा आहे."
+    ]
+   ]
+  ],
+  "gap": [
+   "私の好き＿食べ物はカレーです。",
+   "な",
+   [
+    "の",
+    "だ",
+    "く"
+   ],
+   [
+    "好き takes な before a noun. Mark what you like with が in Aが好きです.",
+    "संज्ञा से पहले 好きな लगाएँ। Aが好きです में पसंद की चीज़ पर が है।",
+    "Noun se pehle 好きな lagao. Aが好きです mein A pasand hai.",
+    "नामापूर्वी 好きな लिहा. Aが好きです मध्ये A आवडतं."
+   ]
+  ],
+  "read": [
+   "「何色が好きですか。」「前は赤が好きでした。今は緑です。」",
+   "「なにいろがすきですか。」「まえはあかがすきでした。いまはみどりです。」",
+   "今、好きな色は何色ですか。",
+   "緑",
+   [
+    "赤",
+    "黒",
+    "白"
+   ],
+   [
+    "前は marks an earlier preference. 今は gives the new one.",
+    "前は पुरानी पसंद है और 今は अभी की।",
+    "前は pehle ki choice, 今は aaj ki choice.",
+    "前は आधीची आवड, 今は आताची."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R28",
+  "parent": "N5-28",
+  "title": [
+   "Asking when",
+   "समय पूछना",
+   "Kab poochhna",
+   "वेळ विचारणे"
+  ],
+  "rule": "いつ ＋ V（に なし）",
+  "explain": [
+   "For a simple when question, use いつ without に. A specific hour takes に.",
+   "कब पूछने के लिए いつ अकेला रखें। निश्चित समय पर に लगाएँ।",
+   "Kab ke liye sirf いつ. Exact time ke baad に lagao.",
+   "कधी विचारताना फक्त いつ वापरा. ठरावीक वेळेला に लावा."
+  ],
+  "examples": [
+   [
+    "いつ日本へ行きますか。",
+    "いつにほんへいきますか。",
+    [
+     "When will you go to Japan?",
+     "आप जापान कब जाएँगे?",
+     "Japan kab jaaoge?",
+     "तुम्ही जपानला कधी जाणार?"
+    ]
+   ]
+  ],
+  "gap": [
+   "「＿帰りますか。」「金曜日に帰ります。」",
+   "いつ",
+   [
+    "だれ",
+    "いくら",
+    "どの"
+   ],
+   [
+    "For a simple when question, use いつ without に. A specific hour takes に.",
+    "कब पूछने के लिए いつ अकेला रखें। निश्चित समय पर に लगाएँ।",
+    "Kab ke liye sirf いつ. Exact time ke baad に lagao.",
+    "कधी विचारताना फक्त いつ वापरा. ठरावीक वेळेला に लावा."
+   ]
+  ],
+  "read": [
+   "「いつ帰国しますか。」「来週の火曜日です。月曜日はまだ東京にいます。」",
+   "「いつきこくしますか。」「らいしゅうのかようびです。げつようびはまだとうきょうにいます。」",
+   "帰国するのはいつですか。",
+   "来週の火曜日",
+   [
+    "来週の月曜日",
+    "今週の火曜日",
+    "今日"
+   ],
+   [
+    "The person is still in Tokyo on Monday.",
+    "सोमवार को वे अभी भी टोक्यो में हैं।",
+    "Monday ko abhi bhi Tokyo mein hain.",
+    "सोमवारी ते अजून टोकियोत आहेत."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R30",
+  "parent": "N5-30",
+  "title": [
+   "In which language?",
+   "किस भाषा में?",
+   "Kaunsi language mein?",
+   "कोणत्या भाषेत?"
+  ],
+  "rule": "言語 ＋ で",
+  "explain": [
+   "Use で for the language you speak, write or read in.",
+   "बोलने, लिखने या पढ़ने की भाषा के साथ で लगाएँ।",
+   "Jis language mein bolte ya likhte ho, uske baad で lagao.",
+   "ज्या भाषेत बोलता किंवा लिहिता तिच्यानंतर で लावा."
+  ],
+  "examples": [
+   [
+    "日本語で手紙を書きます。",
+    "にほんごでてがみをかきます。",
+    [
+     "I write letters in Japanese.",
+     "मैं जापानी में चिट्ठी लिखता हूँ।",
+     "Japanese mein letter likhta hoon.",
+     "मी जपानीत पत्र लिहितो."
+    ]
+   ]
+  ],
+  "gap": [
+   "英語＿名前を書いてください。",
+   "で",
+   [
+    "に",
+    "へ",
+    "が"
+   ],
+   [
+    "Use で for the language you speak, write or read in.",
+    "बोलने, लिखने या पढ़ने की भाषा के साथ で लगाएँ।",
+    "Jis language mein bolte ya likhte ho, uske baad で lagao.",
+    "ज्या भाषेत बोलता किंवा लिहिता तिच्यानंतर で लावा."
+   ]
+  ],
+  "read": [
+   "家ではヒンディー語で話します。学校では英語で話します。",
+   "いえではひんでぃーごではなします。がっこうではえいごではなします。",
+   "学校では何語で話しますか。",
+   "英語",
+   [
+    "日本語",
+    "ヒンディー語",
+    "中国語"
+   ],
+   [
+    "学校では introduces the school setting.",
+    "学校では से स्कूल की बात शुरू होती है।",
+    "学校では ke baad school ki language hai.",
+    "学校では नंतर शाळेतील भाषेचा उल्लेख आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R32",
+  "parent": "N5-32",
+  "title": [
+   "Going nowhere",
+   "कहीं न जाना",
+   "Kahin na jaana",
+   "कुठेही न जाणे"
+  ],
+  "rule": "どこへも ＋ 否定",
+  "explain": [
+   "Keep the direction marker へ before も in どこへも行きません.",
+   "どこへも में दिशा का へ, も से पहले रहता है।",
+   "どこへも mein へ direction ka hai. Verb negative rakho.",
+   "どこへも मध्ये दिशेचा へ आधी आणि मग も येतो. क्रियापद नकारार्थी ठेवा."
+  ],
+  "examples": [
+   [
+    "日曜日はどこへも行きません。",
+    "にちようびはどこへもいきません。",
+    [
+     "I don’t go anywhere on Sundays.",
+     "रविवार को कहीं नहीं जाता।",
+     "Sunday ko kahin nahi jaata.",
+     "रविवारी कुठेही जात नाही."
+    ]
+   ]
+  ],
+  "gap": [
+   "今日は一日中うちにいます。どこへ＿行きません。",
+   "も",
+   [
+    "を",
+    "が",
+    "で"
+   ],
+   [
+    "Keep the direction marker へ before も in どこへも行きません.",
+    "どこへも में दिशा का へ, も से पहले रहता है।",
+    "どこへも mein へ direction ka hai. Verb negative rakho.",
+    "どこへも मध्ये दिशेचा へ आधी आणि मग も येतो. क्रियापद नकारार्थी ठेवा."
+   ]
+  ],
+  "read": [
+   "土曜日は海へ行きました。日曜日は雨でしたから、どこへも行きませんでした。",
+   "どようびはうみへいきました。にちようびはあめでしたから、どこへもいきませんでした。",
+   "日曜日はどこへ行きましたか。",
+   "どこへも行きませんでした",
+   [
+    "海",
+    "町",
+    "山"
+   ],
+   [
+    "The trip to the sea was on Saturday.",
+    "समुद्र की सैर शनिवार को थी।",
+    "Beach par Saturday ko gaye the.",
+    "समुद्रावर शनिवारी गेले होते."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R35",
+  "parent": "N5-35",
+  "title": [
+   "Already or not yet",
+   "हो गया या अभी नहीं",
+   "Ho gaya ya abhi nahi",
+   "झालं की अजून नाही"
+  ],
+  "rule": "もう ＋ Vました ／ まだです",
+  "explain": [
+   "Ask if something is finished with もう and a past verb. Reply まだです if it is pending.",
+   "काम पूरा हुआ या नहीं जानने के लिए もう और भूतकाल लगाएँ। बाकी हो तो まだです कहें।",
+   "Kaam ho gaya ho to もう aur past verb. Baaki ho to まだです.",
+   "काम पूर्ण झालं का विचारताना もう व भूतकाळ वापरा. बाकी असेल तर まだです म्हणा."
+  ],
+  "examples": [
+   [
+    "もう昼ご飯を食べましたか。",
+    "もうひるごはんをたべましたか。",
+    [
+     "Have you eaten lunch yet?",
+     "क्या आपने दोपहर का खाना खा लिया?",
+     "Lunch kar liya kya?",
+     "दुपारचं जेवण झालं का?"
+    ]
+   ]
+  ],
+  "gap": [
+   "「もう宿題をしましたか。」「いいえ、＿です。」",
+   "まだ",
+   [
+    "もう",
+    "あまり",
+    "とても"
+   ],
+   [
+    "Ask if something is finished with もう and a past verb. Reply まだです if it is pending.",
+    "काम पूरा हुआ या नहीं जानने के लिए もう और भूतकाल लगाएँ। बाकी हो तो まだです कहें।",
+    "Kaam ho gaya ho to もう aur past verb. Baaki ho to まだです.",
+    "काम पूर्ण झालं का विचारताना もう व भूतकाळ वापरा. बाकी असेल तर まだです म्हणा."
+   ]
+  ],
+  "read": [
+   "「もう切符を買いましたか。」「はい。でも、ホテルの予約はまだです。」",
+   "「もうきっぷをかいましたか。」「はい。でも、ほてるのよやくはまだです。」",
+   "何がまだですか。",
+   "ホテルの予約",
+   [
+    "切符を買うこと",
+    "朝ご飯",
+    "仕事"
+   ],
+   [
+    "でも introduces the unfinished hotel booking.",
+    "でも के बाद होटल की बुकिंग बाकी है।",
+    "でも ke baad hotel booking baaki hai.",
+    "でも नंतर हॉटेलचं आरक्षण बाकी असल्याचं कळतं."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R36",
+  "parent": "N5-36",
+  "title": [
+   "How often",
+   "कितनी बार",
+   "Kitni baar",
+   "किती वेळा"
+  ],
+  "rule": "期間 に ＋ 回数",
+  "explain": [
+   "Put the time period before に and the number of times after it.",
+   "अवधि に से पहले और बार की गिनती उसके बाद रखें।",
+   "Period pehle, に ke baad kitni baar.",
+   "कालावधी に आधी आणि संख्या त्यानंतर येते."
+  ],
+  "examples": [
+   [
+    "一週間に二回泳ぎます。",
+    "いっしゅうかんににかいおよぎます。",
+    [
+     "I swim twice a week.",
+     "मैं हफ़्ते में दो बार तैरता हूँ।",
+     "Week mein do baar swim karta hoon.",
+     "मी आठवड्यात दोनदा पोहतो."
+    ]
+   ]
+  ],
+  "gap": [
+   "一か月＿三回映画を見ます。",
+   "に",
+   [
+    "を",
+    "へ",
+    "が"
+   ],
+   [
+    "Put the time period before に and the number of times after it.",
+    "अवधि に से पहले और बार की गिनती उसके बाद रखें।",
+    "Period pehle, に ke baad kitni baar.",
+    "कालावधी に आधी आणि संख्या त्यानंतर येते."
+   ]
+  ],
+  "read": [
+   "月曜日と木曜日に空手を習います。土曜日にはピアノを習います。",
+   "げつようびともくようびにからてをならいます。どようびにはぴあのをならいます。",
+   "一週間に何回空手を習いますか。",
+   "二回",
+   [
+    "一回",
+    "三回",
+    "四回"
+   ],
+   [
+    "Count Monday and Thursday. Saturday is for piano.",
+    "सोमवार और गुरुवार गिनें। शनिवार पियानो के लिए है।",
+    "Monday aur Thursday ko karate hai. Saturday ko piano.",
+    "सोमवार व गुरुवार मोजा. शनिवारी पियानो असतो."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R37",
+  "parent": "N5-37",
+  "title": [
+   "Offering help",
+   "मदद की पेशकश",
+   "Help offer karna",
+   "मदत देऊ करणे"
+  ],
+  "rule": "Vます − ます ＋ ましょうか",
+  "explain": [
+   "A question with ましょうか can offer to do something for someone.",
+   "किसी के लिए काम करने की पेशकश में ましょうか बोलें।",
+   "Kisi ka kaam karne ki offer ke liye ましょうか bolo.",
+   "एखाद्याचं काम करून देऊ का विचारताना ましょうか वापरा."
+  ],
+  "examples": [
+   [
+    "傘を貸しましょうか。",
+    "かさをかしましょうか。",
+    [
+     "Shall I lend you my umbrella?",
+     "क्या मैं आपको अपना छाता उधार दूँ?",
+     "Main tumhe apna chhaata udhaar doon?",
+     "मी तुम्हाला माझी छत्री वापरायला देऊ का?"
+    ]
+   ]
+  ],
+  "gap": [
+   "「窓を開け＿か。」「ええ、お願いします。」",
+   "ましょう",
+   [
+    "て",
+    "ないで",
+    "たこと"
+   ],
+   [
+    "A question with ましょうか can offer to do something for someone.",
+    "किसी के लिए काम करने की पेशकश में ましょうか बोलें।",
+    "Kisi ka kaam karne ki offer ke liye ましょうか bolo.",
+    "एखाद्याचं काम करून देऊ का विचारताना ましょうか वापरा."
+   ]
+  ],
+  "read": [
+   "「重いですね。私が持ちましょうか。」「ありがとう。じゃ、この箱をお願いします。」",
+   "「おもいですね。わたしがもちましょうか。」「ありがとう。じゃ、このはこをおねがいします。」",
+   "何を持ってもらいますか。",
+   "箱",
+   [
+    "本",
+    "いす",
+    "机"
+   ],
+   [
+    "この箱 is the requested item.",
+    "この箱 यानी यह डिब्बा।",
+    "この箱 matlab yeh box.",
+    "この箱 म्हणजे ही पेटी."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R39",
+  "parent": "N5-39",
+  "title": [
+   "A past wish",
+   "पुरानी इच्छा",
+   "Pehle ki wish",
+   "पूर्वीची इच्छा"
+  ],
+  "rule": "Vます − ます ＋ たかった",
+  "explain": [
+   "Conjugate たい like an い-adjective. Past たかった describes what you wanted.",
+   "たい का भूतकाल たかった है। इससे पुरानी इच्छा बताएँ।",
+   "たい ka past たかった hai, pehle ki wish ke liye.",
+   "たい चा भूतकाळ たかった आहे. तो पूर्वीची इच्छा सांगतो."
+  ],
+  "examples": [
+   [
+    "京都へ行きたかったです。",
+    "きょうとへいきたかったです。",
+    [
+     "I wanted to go to Kyoto.",
+     "मैं क्योटो जाना चाहता था।",
+     "Kyoto jaana chahta tha.",
+     "मला क्योतोला जायचं होतं."
+    ]
+   ]
+  ],
+  "gap": [
+   "昨日は海で泳ぎ＿です。でも雨でした。",
+   "たかった",
+   [
+    "たいでした",
+    "たくでした",
+    "たかい"
+   ],
+   [
+    "Conjugate たい like an い-adjective. Past たかった describes what you wanted.",
+    "たい का भूतकाल たかった है। इससे पुरानी इच्छा बताएँ।",
+    "たい ka past たかった hai, pehle ki wish ke liye.",
+    "たい चा भूतकाळ たかった आहे. तो पूर्वीची इच्छा सांगतो."
+   ]
+  ],
+  "read": [
+   "昨日は映画を見たかったです。でも、忙しくて家で仕事をしました。",
+   "きのうはえいがをみたかったです。でも、いそがしくていえでしごとをしました。",
+   "昨日、何をしましたか。",
+   "家で仕事をしました",
+   [
+    "映画を見ました",
+    "学校へ行きました",
+    "泳ぎました"
+   ],
+   [
+    "見たかった was a wish. 仕事をしました describes the action.",
+    "देखना इच्छा थी। असल में घर पर काम किया।",
+    "Movie dekhni thi, par ghar par kaam kiya.",
+    "चित्रपट पाहायचा होता, पण घरी काम केलं."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R45",
+  "parent": "N5-45",
+  "title": [
+   "Requesting an item",
+   "चीज़ माँगना",
+   "Cheez maangna",
+   "वस्तू मागणे"
+  ],
+  "rule": "N を ＋ ください",
+  "explain": [
+   "Use noun + をください to ask for an item. For an action use a て-form.",
+   "चीज़ माँगते समय をください और काम के लिए てください लगाएँ।",
+   "Cheez ke liye をください, action ke liye てください.",
+   "वस्तू मागताना をください आणि कृतीसाठी てください वापरा."
+  ],
+  "examples": [
+   [
+    "水をください。",
+    "みずをください。",
+    [
+     "Water, please.",
+     "कृपया पानी दीजिए।",
+     "Paani dijiye.",
+     "पाणी द्या."
+    ]
+   ]
+  ],
+  "gap": [
+   "すみません、このパン＿ください。",
+   "を",
+   [
+    "が",
+    "へ",
+    "に"
+   ],
+   [
+    "Use noun + をください to ask for an item. For an action use a て-form.",
+    "चीज़ माँगते समय をください और काम के लिए てください लगाएँ।",
+    "Cheez ke liye をください, action ke liye てください.",
+    "वस्तू मागताना をください आणि कृतीसाठी てください वापरा."
+   ]
+  ],
+  "read": [
+   "「コーヒーを二つください。」「お砂糖は？」「一つだけお願いします。」",
+   "「こーひーをふたつください。」「おさとうは？」「ひとつだけおねがいします。」",
+   "コーヒーはいくつですか。",
+   "二つ",
+   [
+    "一つ",
+    "三つ",
+    "四つ"
+   ],
+   [
+    "二つ counts coffees. 一つ is for sugar.",
+    "दो कॉफ़ी हैं। एक चीनी के लिए है।",
+    "Do coffee hain. Ek sugar ke liye hai.",
+    "कॉफी दोन आहेत. एक साखरेसाठी आहे."
+   ]
+  ]
+ },
+ {
+  "id": "N5-R50",
+  "parent": "N5-50",
+  "title": [
+   "Actions in sequence",
+   "एक के बाद एक काम",
+   "Kaam ka order",
+   "क्रियांचा क्रम"
+  ],
+  "rule": "Vて、Vて、V",
+  "explain": [
+   "Link actions in order with て. The last verb carries the tense.",
+   "कामों को क्रम से て से जोड़ें। आखिरी क्रिया काल बताती है।",
+   "Actions ko て se jodo. Last verb tense dikhata hai.",
+   "कृती क्रमाने て ने जोडा. शेवटचं क्रियापद काळ सांगतं."
+  ],
+  "examples": [
+   [
+    "起きて、顔を洗って、朝ご飯を食べました。",
+    "おきて、かおをあらって、あさごはんをたべました。",
+    [
+     "I got up, washed my face and ate breakfast.",
+     "मैं उठा, मुँह धोया और नाश्ता किया।",
+     "Utha, munh dhoya aur breakfast kiya.",
+     "उठलो, तोंड धुतलं आणि नाश्ता केला."
+    ]
+   ]
+  ],
+  "gap": [
+   "昨日、駅まで歩い＿、電車に乗りました。",
+   "て",
+   [
+    "で",
+    "に",
+    "ながら"
+   ],
+   [
+    "Link actions in order with て. The last verb carries the tense.",
+    "कामों को क्रम से て से जोड़ें। आखिरी क्रिया काल बताती है।",
+    "Actions ko て se jodo. Last verb tense dikhata hai.",
+    "कृती क्रमाने て ने जोडा. शेवटचं क्रियापद काळ सांगतं."
+   ]
+  ],
+  "read": [
+   "夕方、スーパーに行って、野菜を買って、家に帰りました。",
+   "ゆうがた、すーぱーにいって、やさいをかって、いえにかえりました。",
+   "家に帰る前に何を買いましたか。",
+   "野菜",
+   [
+    "魚",
+    "肉",
+    "果物"
+   ],
+   [
+    "買って comes after 野菜を. Vegetables were purchased.",
+    "野菜を के बाद 買って है। सब्ज़ी खरीदी गई।",
+    "野菜を買って yaani sabzi khareedi.",
+    "野菜を買って म्हणजे भाजी विकत घेतली."
+   ]
+  ]
+ }
+]

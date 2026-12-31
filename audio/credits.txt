@@ -1,0 +1,18 @@
+Nihongo Quest · Japanese speech
+These are synthesized audio clips made with Open JTalk and HTS via pyopenjtalk-plus. No voice actors recorded these clips. Voices are credited below and neither institution endorses this product. Edited for speed, trimmed, level-adjusted and encoded as mono Ogg Opus. Voice-derived audio is distributed under CC BY 3.0.
+https://creativecommons.org/licenses/by/3.0/
+
+Mei (normal), MMDAgent Project Team
+Copyright 2009–2013 Nagoya Institute of Technology, Department of Computer Science.
+Source https://www.mmdagent.jp/
+Model included in https://pypi.org/project/pyopenjtalk-plus/0.4.1.post11/
+Notice https://github.com/tsukumijima/pyopenjtalk-plus/blob/master/pyopenjtalk/htsvoice/LICENSE_mei_normal.htsvoice
+
+NIT ATR503 M001 (nitech_jp_atr503_m001), HTS Working Group
+Copyright 2003–2012 Nagoya Institute of Technology, Department of Computer Science
+and 2003–2008 Tokyo Institute of Technology, Interdisciplinary Graduate School of Science and Engineering.
+Source https://open-jtalk.sourceforge.net/
+Model https://packages.debian.org/trixie/hts-voice-nitech-jp-atr503-m001
+Notice https://sources.debian.org/src/hts-voice-nitech-jp-atr503-m001/1.05-8/COPYING/
+
+Kanji reference, adapted content and attribution details are in ../data/sources.md. Text licences still apply to the spoken material, including CC BY-SA 4.0 for the kanji examples. Preserve the credits and licence links when sharing the audio.
